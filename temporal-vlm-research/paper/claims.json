@@ -1,0 +1,786 @@
+{
+ "COneTCSup": {
+  "value": "12/12",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "COneTCMin": {
+  "value": "17.4",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "COneTCMax": {
+  "value": "29.2",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CTwoTCSup": {
+  "value": "6/6",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CTwoTCMin": {
+  "value": "2.5",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CTwoTCMax": {
+  "value": "7.9",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CThreeTCSup": {
+  "value": "12/12",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CThreeTCMin": {
+  "value": "16.3",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CThreeTCMax": {
+  "value": "28.8",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CFourTCSup": {
+  "value": "9/9",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CFourTCMin": {
+  "value": "5.7",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CFourTCMax": {
+  "value": "12.3",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "HolmTCMax": {
+  "value": "0.0078",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "SupTCTotal": {
+  "value": "39",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "CellsTCTotal": {
+  "value": "39",
+  "source": "results/analysis/p2test/confirmatory.csv"
+ },
+ "COneTVBSup": {
+  "value": "6/6",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "COneTVBMin": {
+  "value": "19.9",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "COneTVBMax": {
+  "value": "27.6",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CTwoTVBSup": {
+  "value": "4/4",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CTwoTVBMin": {
+  "value": "3.3",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CTwoTVBMax": {
+  "value": "6.1",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CThreeTVBSup": {
+  "value": "6/6",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CThreeTVBMin": {
+  "value": "18.1",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CThreeTVBMax": {
+  "value": "27.7",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CFourTVBSup": {
+  "value": "6/6",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CFourTVBMin": {
+  "value": "9.0",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CFourTVBMax": {
+  "value": "12.6",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "HolmTVBMax": {
+  "value": "0.0044",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "SupTVBTotal": {
+  "value": "22",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "CellsTVBTotal": {
+  "value": "22",
+  "source": "results/analysis/p2tvb/confirmatory.csv"
+ },
+ "COneQTCSup": {
+  "value": "12/12",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "COneQTCMin": {
+  "value": "15.4",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "COneQTCMax": {
+  "value": "28.9",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CTwoQTCSup": {
+  "value": "5/6",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CTwoQTCMin": {
+  "value": "1.1",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CTwoQTCMax": {
+  "value": "3.2",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CThreeQTCSup": {
+  "value": "12/12",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CThreeQTCMin": {
+  "value": "12.4",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CThreeQTCMax": {
+  "value": "28.1",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CFourQTCSup": {
+  "value": "9/9",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CFourQTCMin": {
+  "value": "8.9",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CFourQTCMax": {
+  "value": "13.2",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "HolmQTCMax": {
+  "value": "0.2996",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "SupQTCTotal": {
+  "value": "38",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "CellsQTCTotal": {
+  "value": "39",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "QTwoFailModel": {
+  "value": "9B",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "QTwoFailBudget": {
+  "value": "32",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "QTwoFailDiff": {
+  "value": "\\ensuremath{+1.1}",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "QTwoFailLo": {
+  "value": "\\ensuremath{-1.0}",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "QTwoFailHi": {
+  "value": "\\ensuremath{+3.2}",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "QTwoFailP": {
+  "value": "0.30",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "RefTCMin": {
+  "value": "0.65",
+  "source": "results/analysis/p2test/conditions.csv"
+ },
+ "RefTCMax": {
+  "value": "0.76",
+  "source": "results/analysis/p2test/conditions.csv"
+ },
+ "AnswersTC": {
+  "value": "118,800",
+  "source": "results/analysis/p2test/conditions.csv"
+ },
+ "InvalidTC": {
+  "value": "3",
+  "source": "results/analysis/p2test/conditions.csv"
+ },
+ "QuestionsTC": {
+  "value": "990",
+  "source": "results/analysis/p2test/conditions.csv"
+ },
+ "CellsTC": {
+  "value": "120",
+  "source": "results/analysis/p2test/conditions.csv"
+ },
+ "RefTVBMin": {
+  "value": "0.47",
+  "source": "results/analysis/p2tvb/conditions.csv"
+ },
+ "RefTVBMax": {
+  "value": "0.59",
+  "source": "results/analysis/p2tvb/conditions.csv"
+ },
+ "AnswersTVB": {
+  "value": "93,000",
+  "source": "results/analysis/p2tvb/conditions.csv"
+ },
+ "InvalidTVB": {
+  "value": "24",
+  "source": "results/analysis/p2tvb/conditions.csv"
+ },
+ "QuestionsTVB": {
+  "value": "1,550",
+  "source": "results/analysis/p2tvb/conditions.csv"
+ },
+ "CellsTVB": {
+  "value": "60",
+  "source": "results/analysis/p2tvb/conditions.csv"
+ },
+ "RefQTCMin": {
+  "value": "0.68",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "RefQTCMax": {
+  "value": "0.77",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "AnswersQTC": {
+  "value": "118,800",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "InvalidQTC": {
+  "value": "9,621",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "QuestionsQTC": {
+  "value": "990",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "CellsQTC": {
+  "value": "120",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "QuestionsDev": {
+  "value": "590",
+  "source": "results/analysis/p2dev/conditions.csv"
+ },
+ "QNoneInvalidMin": {
+  "value": "49",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "QNoneInvalidMax": {
+  "value": "94",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "QOtherInvalidMax": {
+  "value": "5.6",
+  "source": "results/analysis/q35test/conditions.csv"
+ },
+ "TsTextTCTwoMin": {
+  "value": "\\ensuremath{+2.7}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TsTextTCTwoMax": {
+  "value": "\\ensuremath{+3.5}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TsTextTCFourMin": {
+  "value": "\\ensuremath{-0.3}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TsTextTCFourMax": {
+  "value": "\\ensuremath{+0.3}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TsTextTCEightMin": {
+  "value": "\\ensuremath{+2.2}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TsTextTCEightMax": {
+  "value": "\\ensuremath{+4.8}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TwoBRecTCMin": {
+  "value": "\\ensuremath{-0.1}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TwoBRecTCMax": {
+  "value": "\\ensuremath{+1.5}",
+  "source": "results/analysis/p2test/contrasts.csv"
+ },
+ "TsTextTVBTwoMin": {
+  "value": "\\ensuremath{-1.3}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TsTextTVBTwoMax": {
+  "value": "\\ensuremath{+1.8}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TsTextTVBFourMin": {
+  "value": "\\ensuremath{-1.1}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TsTextTVBFourMax": {
+  "value": "\\ensuremath{+1.2}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TsTextTVBEightMin": {
+  "value": "\\ensuremath{-0.1}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TsTextTVBEightMax": {
+  "value": "\\ensuremath{+1.3}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TwoBRecTVBMin": {
+  "value": "\\ensuremath{+0.8}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "TwoBRecTVBMax": {
+  "value": "\\ensuremath{+1.7}",
+  "source": "results/analysis/p2tvb/contrasts.csv"
+ },
+ "CountRevMin": {
+  "value": "\\ensuremath{-1.5}",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "CountRevMax": {
+  "value": "\\ensuremath{+1.1}",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "CountShufBigMin": {
+  "value": "6.2",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "CountShufBigMax": {
+  "value": "6.7",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "MovFourPos": {
+  "value": "\\ensuremath{-28.4}",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "MovFourSrc": {
+  "value": "\\ensuremath{-4.7}",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "QTwoValidMin": {
+  "value": "\\ensuremath{+2.1}",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoValidMax": {
+  "value": "\\ensuremath{+3.8}",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoValidCIExcl": {
+  "value": "6/6",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoFailValidDiff": {
+  "value": "\\ensuremath{+3.8}",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoFailValidLo": {
+  "value": "\\ensuremath{+2.1}",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoFailValidHi": {
+  "value": "\\ensuremath{+5.5}",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoFailValidN": {
+  "value": "932",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoFailInvPos": {
+  "value": "2.0",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QTwoFailInvSrc": {
+  "value": "5.6",
+  "source": "results/verified/q35test-*/scores.csv.gz (both-valid subset)"
+ },
+ "QSupTotal": {
+  "value": "38 of 39",
+  "source": "results/analysis/q35test/confirmatory.csv"
+ },
+ "ReproCells": {
+  "value": "6",
+  "source": "results/verified/p2*/reproduce_report.json"
+ },
+ "ReproResponses": {
+  "value": "7,620",
+  "source": "results/verified/p2*/reproduce_report.json"
+ },
+ "ShareEightBEight": {
+  "value": "34",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBEightLo": {
+  "value": "23",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBEightHi": {
+  "value": "46",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBSixteen": {
+  "value": "49",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBSixteenLo": {
+  "value": "38",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBSixteenHi": {
+  "value": "62",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBThirtyTwo": {
+  "value": "58",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBThirtyTwoLo": {
+  "value": "46",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBThirtyTwoHi": {
+  "value": "70",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecTwoBMin": {
+  "value": "\\ensuremath{+0.3}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecTwoBMax": {
+  "value": "\\ensuremath{+0.8}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShufRecTwoBMin": {
+  "value": "\\ensuremath{-0.1}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShufRecTwoBMax": {
+  "value": "\\ensuremath{+1.5}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareTwoBMin": {
+  "value": "\\ensuremath{-1}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareTwoBMax": {
+  "value": "13",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "GapPosTwoB": {
+  "value": "0 of 5",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "GapNegTwoB": {
+  "value": "0",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecFourBMin": {
+  "value": "\\ensuremath{+4.0}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecFourBMax": {
+  "value": "\\ensuremath{+5.3}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShufRecFourBMin": {
+  "value": "\\ensuremath{+2.5}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShufRecFourBMax": {
+  "value": "\\ensuremath{+5.4}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareFourBMin": {
+  "value": "21",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareFourBMax": {
+  "value": "39",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "GapPosFourB": {
+  "value": "1 of 5",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "GapNegFourB": {
+  "value": "1",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecEightBMin": {
+  "value": "\\ensuremath{+0.1}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecEightBMax": {
+  "value": "\\ensuremath{+0.8}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShufRecEightBMin": {
+  "value": "\\ensuremath{+4.9}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShufRecEightBMax": {
+  "value": "\\ensuremath{+7.9}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBMin": {
+  "value": "34",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "ShareEightBMax": {
+  "value": "58",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "GapPosEightB": {
+  "value": "5 of 5",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "GapNegEightB": {
+  "value": "0",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "RevRecEightBAllMax": {
+  "value": "1.2",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "QGapPos": {
+  "value": "2 of 9",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "QShareMin": {
+  "value": "8",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "QShareMax": {
+  "value": "25",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "QRevRecMin": {
+  "value": "\\ensuremath{-0.2}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "QRevRecMax": {
+  "value": "\\ensuremath{+2.0}",
+  "source": "results/verified/*/scores.csv.gz (recovery_rows in build_paper_assets.py)"
+ },
+ "MovFourShare": {
+  "value": "83",
+  "source": "results/analysis/p2tvb/accuracy_by_dim.csv"
+ },
+ "MovConfOppMin": {
+  "value": "45",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovConfOppMax": {
+  "value": "82",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovConfCorMin": {
+  "value": "1",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovConfCorMax": {
+  "value": "19",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovTwoAcc": {
+  "value": "0.134",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovTwoOpp": {
+  "value": "38",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovTwoOppEight": {
+  "value": "19",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovBigOppMin": {
+  "value": "5",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovBigOppMax": {
+  "value": "16",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovRevOppMin": {
+  "value": "56",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "MovRevOppMax": {
+  "value": "83",
+  "source": "results/analysis/p2tvb/direction_errors.csv"
+ },
+ "SeedCTwoMin": {
+  "value": "\\ensuremath{+2.5}",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedCTwoMax": {
+  "value": "\\ensuremath{+7.9}",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedCTwoCIPos": {
+  "value": "18 of 18",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedRecSpanTwoBMax": {
+  "value": "2.3",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareTwoBMin": {
+  "value": "\\ensuremath{-1}",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareTwoBMax": {
+  "value": "18",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedGapPosTwoB": {
+  "value": "7 of 9",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedRecSpanFourBMax": {
+  "value": "2.0",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareFourBMin": {
+  "value": "21",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareFourBMax": {
+  "value": "39",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedGapPosFourB": {
+  "value": "2 of 9",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedRecSpanEightBMax": {
+  "value": "2.5",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBMin": {
+  "value": "31",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBMax": {
+  "value": "58",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedGapPosEightB": {
+  "value": "9 of 9",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedRuleEightB": {
+  "value": "holds",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBEightMean": {
+  "value": "32",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBEightMin": {
+  "value": "31",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBEightMax": {
+  "value": "34",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBThirtyTwoMean": {
+  "value": "54",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBThirtyTwoMin": {
+  "value": "52",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedShareEightBThirtyTwoMax": {
+  "value": "58",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedLossSpanMax": {
+  "value": "2.2",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "RevClockMin": {
+  "value": "\\ensuremath{-4.9}",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockMax": {
+  "value": "\\ensuremath{+0.2}",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockCINeg": {
+  "value": "3 of 12",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockSmaller": {
+  "value": "12 of 12",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockCOneMin": {
+  "value": "17.4",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockFourBMin": {
+  "value": "\\ensuremath{-4.9}",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockFourBMax": {
+  "value": "\\ensuremath{-1.2}",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockEightBMin": {
+  "value": "\\ensuremath{-1.7}",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "RevClockEightBMax": {
+  "value": "\\ensuremath{+0.2}",
+  "source": "results/verified/{p2test,p2revclock}-*/scores.csv.gz (amendment2_robustness.revclock_rows)"
+ },
+ "TokInvPosMax": {
+  "value": "1.4",
+  "source": "results/verified/q35tokens-*/scores.csv.gz (amendment2_robustness.tokens_rows)"
+ },
+ "TokInvNoneMin": {
+  "value": "24.9",
+  "source": "results/verified/q35tokens-*/scores.csv.gz (amendment2_robustness.tokens_rows)"
+ },
+ "TokInvNoneMax": {
+  "value": "72.3",
+  "source": "results/verified/q35tokens-*/scores.csv.gz (amendment2_robustness.tokens_rows)"
+ },
+ "TokInterp": {
+  "value": "0 of 6",
+  "source": "results/verified/q35tokens-*/scores.csv.gz (amendment2_robustness.tokens_rows)"
+ },
+ "QReproCells": {
+  "value": "4",
+  "source": "results/verified/q35test-*/reproduce_report.json"
+ },
+ "QReproResponses": {
+  "value": "3,960",
+  "source": "results/verified/q35test-*/reproduce_report.json"
+ }
+}

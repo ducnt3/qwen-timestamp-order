@@ -1,0 +1,11 @@
+# 10-sample smoke test of the pilot config.
+run_name: smoke-qwen3vl4b-8f-uniform
+paper: paper1
+model_config_path: configs/models/qwen3_vl_4b_instruct.yaml
+dataset_config_path: configs/datasets/tempcompass.yaml
+sampling: {frame_budget: 8, strategy: uniform, perturbation: none, timestamp_mode: positional, seed: 42}
+selection: {split: dev, max_samples: 10, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 32, do_sample: false}
+prompt_template_version: v1
+seed: 42
+gpu_hourly_rate_usd: null   # owned hardware; set an electricity/amortisation rate if wanted

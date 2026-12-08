@@ -1,0 +1,65 @@
+{
+  "experiment": {
+    "run_name": "p2tvb-qwen3-vl-4b-instruct-32f-chrono-tspositional",
+    "paper": "paper1",
+    "model_config_path": "configs/models/qwen3_vl_4b_instruct.yaml",
+    "dataset_config_path": "configs/datasets/tvbench.yaml",
+    "sampling": {
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    "selection": {
+      "split": "all",
+      "max_samples": null,
+      "stratify_by": "dim",
+      "seed": 42
+    },
+    "decoding": {
+      "temperature": 0.0,
+      "max_new_tokens": 32,
+      "do_sample": false
+    },
+    "prompt_template_version": "v1",
+    "seed": 42,
+    "output_root": "results/runs",
+    "mlflow_tracking_uri": "sqlite:///mlruns/mlflow.db",
+    "mlflow_experiment": "temporal-vlm-phase2",
+    "flush_every": 10,
+    "gpu_hourly_rate_usd": null
+  },
+  "model": {
+    "name": "qwen3-vl-4b-instruct",
+    "adapter": "qwen3_vl",
+    "hf_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "license": "apache-2.0",
+    "dtype": "bfloat16",
+    "attn_implementation": "sdpa",
+    "quantization": "none",
+    "max_pixels_per_frame": 200704,
+    "min_pixels_per_frame": 16384
+  },
+  "dataset": {
+    "name": "tvbench",
+    "adapter": "tvbench",
+    "hf_repo": "FunAILab/TVBench",
+    "revision": "1d933b2aced8da5d6b315bb6a37807d126e05526",
+    "task_format": "multi-choice",
+    "video_dir": "data/cache/tvbench/videos",
+    "manifest_path": "data/manifests/tvbench.jsonl",
+    "license_note": "CC-BY-4.0 (card); underlying video sources unverified - see research/ethics_and_licenses.md",
+    "dev_fraction": 0.3,
+    "split_salt": "tvr-split-v1",
+    "mock_num_videos": 12,
+    "tasks": [
+      "action_sequence",
+      "scene_transition",
+      "moving_direction",
+      "action_localization",
+      "action_count"
+    ]
+  }
+}

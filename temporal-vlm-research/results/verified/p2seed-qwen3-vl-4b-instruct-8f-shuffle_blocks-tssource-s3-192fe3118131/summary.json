@@ -1,0 +1,54 @@
+{
+  "scorer_version": "mc-rule-v1",
+  "n_predictions": 990,
+  "n_errors": 0,
+  "n_scored": 990,
+  "accuracy": 0.6242424242424243,
+  "accuracy_ci95": [
+    0.5862346516607769,
+    0.6683770557667992
+  ],
+  "ci_method": "cluster_bootstrap(group_id,n=2000)",
+  "invalid_rate": 0.0,
+  "accuracy_valid_only": 0.6242424242424243,
+  "n_videos": 255,
+  "n_groups": 132,
+  "by_dim": {
+    "action": {
+      "n": 252,
+      "accuracy": 0.9682539682539683,
+      "invalid_rate": 0.0
+    },
+    "attribute_change": {
+      "n": 186,
+      "accuracy": 0.5913978494623656,
+      "invalid_rate": 0.0
+    },
+    "direction": {
+      "n": 175,
+      "accuracy": 0.4228571428571429,
+      "invalid_rate": 0.0
+    },
+    "order": {
+      "n": 197,
+      "accuracy": 0.5431472081218274,
+      "invalid_rate": 0.0
+    },
+    "speed": {
+      "n": 180,
+      "accuracy": 0.46111111111111114,
+      "invalid_rate": 0.0
+    }
+  },
+  "latency_p50_s": 0.18268481400446035,
+  "latency_p95_s": 0.3096426891956068,
+  "run_id": "p2seed-qwen3-vl-4b-instruct-8f-shuffle_blocks-tssource-s3-192fe3118131",
+  "n_selected": 990,
+  "complete": true,
+  "peak_vram_gib": 8.53128957748413,
+  "gpu_seconds_per_question": 0.18134606159489128,
+  "est_usd_per_1000_questions": null,
+  "mean_video_tokens": 752.8484848484849,
+  "evaluated_at": "2026-12-08T05:07:42+00:00",
+  "mlflow_run_id": "ef5c1fcc6e2f4bd182f11f942e094630"
+}

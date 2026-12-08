@@ -1,0 +1,80 @@
+repro start Thu Nov 19 10:57:17 AM +07 2026, power limit 350.00 W
+=== p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846 10:57
+ Container p2-repro Creating 
+ Container p2-repro Created 
+{
+  "run_a": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846",
+  "run_b": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846-repro-20261119T035718",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.6686868686868687,
+  "accuracy_b": 0.6686868686868687
+}
+=== p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tssource-s1-f3d3e5175bc5 11:00
+ Container p2-repro Creating 
+ Container p2-repro Created 
+{
+  "run_a": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tssource-s1-f3d3e5175bc5",
+  "run_b": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tssource-s1-f3d3e5175bc5-repro-20261119T040016",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.6383838383838384,
+  "accuracy_b": 0.6383838383838384
+}
+=== p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb 11:06
+ Container p2-repro Creating 
+ Container p2-repro Created 
+{
+  "run_a": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb",
+  "run_b": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb-repro-20261119T040605",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.4696969696969697,
+  "accuracy_b": 0.4696969696969697
+}
+=== p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1 11:19
+ Container p2-repro Creating 
+ Container p2-repro Created 
+{
+  "run_a": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1",
+  "run_b": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1-repro-20261119T041949",
+  "n_common": 1550,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.4832258064516129,
+  "accuracy_b": 0.4832258064516129
+}
+=== p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7 11:50
+ Container p2-repro Creating 
+ Container p2-repro Created 
+{
+  "run_a": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7",
+  "run_b": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7-repro-20261119T045022",
+  "n_common": 1550,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.32903225806451614,
+  "accuracy_b": 0.32903225806451614
+}
+=== p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e 12:16
+ Container p2-repro Creating 
+ Container p2-repro Created 
+{
+  "run_a": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e",
+  "run_b": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e-repro-20261119T051700",
+  "n_common": 1550,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.4638709677419355,
+  "accuracy_b": 0.4638709677419355
+}
+exit=0

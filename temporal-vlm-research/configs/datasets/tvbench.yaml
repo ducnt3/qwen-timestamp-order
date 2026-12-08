@@ -1,0 +1,11 @@
+# External validation (decision 2026-11-15). HF FunAILab/TVBench, card license CC-BY-4.0, ungated.
+# Revision = the authors' pinned annotation revision. Action Antonym excluded (needs NTU RGB+D access).
+# Order-dependent tasks + action_count as an order-invariant control.
+name: tvbench
+adapter: tvbench
+hf_repo: FunAILab/TVBench
+revision: 1d933b2aced8da5d6b315bb6a37807d126e05526
+video_dir: data/cache/tvbench/videos
+manifest_path: data/manifests/tvbench.jsonl
+license_note: "CC-BY-4.0 (card); underlying video sources unverified - see research/ethics_and_licenses.md"
+tasks: [action_sequence, scene_transition, moving_direction, action_localization, action_count]

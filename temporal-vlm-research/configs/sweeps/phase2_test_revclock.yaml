@@ -1,0 +1,12 @@
+# Amendment 2, R2 (exploratory): chronological frames with the reversed (descending) clock.
+sweep_name: p2revclock
+model_config_paths:
+  - configs/models/qwen3_vl_4b_instruct.yaml
+  - configs/models/qwen3_vl_8b_instruct.yaml
+  - configs/models/qwen3_vl_2b_instruct.yaml
+dataset_config_path: configs/datasets/tempcompass.yaml
+frame_budgets: [4, 8, 16, 32]
+conditions:
+  - {perturbation: none, timestamp_mode: reversed}
+selection: {split: test, max_samples: null, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 32, do_sample: false}

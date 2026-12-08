@@ -1,0 +1,6 @@
+run_name: mock-ci
+model_config_path: configs/models/mock.yaml
+dataset_config_path: configs/datasets/mock.yaml
+sampling: {frame_budget: 8}
+selection: {split: all, max_samples: null}
+mlflow_tracking_uri: null

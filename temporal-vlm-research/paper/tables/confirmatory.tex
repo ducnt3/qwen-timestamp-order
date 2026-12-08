@@ -1,0 +1,11 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & Contrast & \multicolumn{2}{c}{Qwen3-VL, TempCompass} & \multicolumn{2}{c}{Qwen3-VL, TVBench} & \multicolumn{2}{c}{Qwen3.5, TempCompass} \\
+ & & sup. & range (pp) & sup. & range (pp) & sup. & range (pp) \\
+\midrule
+C1 & reverse, monotonic clock $-$ ref. & 12/12 & $-29.2$ to $-17.4$ & 6/6 & $-27.6$ to $-19.9$ & 12/12 & $-28.9$ to $-15.4$ \\
+C2 & shuffle\_blocks: source $-$ positional clock & 6/6 & $+2.5$ to $+7.9$ & 4/4 & $+3.3$ to $+6.1$ & 5/6 & $+1.1$ to $+3.2$ \\
+C3 & reverse\_blocks, exact clock $-$ ref. & 12/12 & $-28.8$ to $-16.3$ & 6/6 & $-27.7$ to $-18.1$ & 12/12 & $-28.1$ to $-12.4$ \\
+C4 & shuffle\_blocks, exact clock $-$ ref. & 9/9 & $-12.3$ to $-5.7$ & 6/6 & $-12.6$ to $-9.0$ & 9/9 & $-13.2$ to $-8.9$ \\
+\bottomrule
+\end{tabular}

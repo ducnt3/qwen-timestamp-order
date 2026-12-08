@@ -1,0 +1,10 @@
+{
+  "run_a": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1",
+  "run_b": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1-repro-20261119T041949",
+  "n_common": 1550,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.4832258064516129,
+  "accuracy_b": 0.4832258064516129
+}

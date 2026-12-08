@@ -1,0 +1,22 @@
+# Generalization to Qwen3.5 (preregistration.md, Amendment 1, registered before any Qwen3.5 run).
+# Identical to phase2_tvbench.yaml except models and sweep name.
+sweep_name: q35tvb
+model_config_paths:
+  - configs/models/qwen3_5_4b.yaml
+  - configs/models/qwen3_5_2b.yaml
+  - configs/models/qwen3_5_9b.yaml
+dataset_config_path: configs/datasets/tvbench.yaml
+frame_budgets: [8, 32]
+conditions:
+  - {perturbation: none, timestamp_mode: positional}     # reference
+  - {perturbation: none, timestamp_mode: none}
+  - {perturbation: reverse, timestamp_mode: positional}  # C1
+  - {perturbation: reverse, timestamp_mode: source}
+  - {perturbation: reverse_blocks, timestamp_mode: positional}
+  - {perturbation: reverse_blocks, timestamp_mode: source}  # C3
+  - {perturbation: shuffle, timestamp_mode: positional, seed: 1}
+  - {perturbation: shuffle, timestamp_mode: source, seed: 1}
+  - {perturbation: shuffle_blocks, timestamp_mode: positional, seed: 1}  # C2
+  - {perturbation: shuffle_blocks, timestamp_mode: source, seed: 1}      # C2, C4
+selection: {split: all, max_samples: null, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 32, do_sample: false}

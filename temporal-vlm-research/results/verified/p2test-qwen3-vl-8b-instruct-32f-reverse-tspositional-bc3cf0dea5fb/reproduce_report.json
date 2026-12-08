@@ -1,0 +1,10 @@
+{
+  "run_a": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb",
+  "run_b": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb-repro-20261119T040605",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.4696969696969697,
+  "accuracy_b": 0.4696969696969697
+}

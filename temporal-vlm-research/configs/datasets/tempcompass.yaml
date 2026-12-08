@@ -1,0 +1,13 @@
+# Annotations: HF lmms-lab/TempCompass (redirects to lmms-eval/TempCompass), pinned commit.
+# Videos come from the same repo's tempcompass_videos.zip into a local, git-ignored cache.
+# License/terms: see research/ethics_and_licenses.md before any redistribution.
+name: tempcompass
+adapter: tempcompass
+hf_repo: lmms-lab/TempCompass
+revision: c8a67d88a3bc6fd4b2f9ae2f9e112668fbe05722
+task_format: multi-choice
+video_dir: data/cache/tempcompass/videos
+manifest_path: data/manifests/tempcompass_mc.jsonl
+license_note: "TempCompass research use; see research/ethics_and_licenses.md"
+dev_fraction: 0.3
+split_salt: tvr-split-v1

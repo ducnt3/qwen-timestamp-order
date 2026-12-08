@@ -1,0 +1,6 @@
+name: mock-moving-square
+adapter: mock
+video_dir: data/cache/mock/videos
+manifest_path: data/manifests/mock.jsonl
+dev_fraction: 0.5
+mock_num_videos: 12

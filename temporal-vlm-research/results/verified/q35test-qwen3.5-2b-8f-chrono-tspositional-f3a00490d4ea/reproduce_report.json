@@ -1,0 +1,10 @@
+{
+  "run_a": "q35test-qwen3.5-2b-8f-chrono-tspositional-f3a00490d4ea",
+  "run_b": "q35test-qwen3.5-2b-8f-chrono-tspositional-f3a00490d4ea-repro-20261208T024834",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.705050505050505,
+  "accuracy_b": 0.705050505050505
+}

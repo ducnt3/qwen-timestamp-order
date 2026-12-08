@@ -1,0 +1,6 @@
+# External-validation reference cell (also used for `datasets prepare/validate` of TVBench).
+run_name: tvb-qwen3vl4b-8f-uniform
+model_config_path: configs/models/qwen3_vl_4b_instruct.yaml
+dataset_config_path: configs/datasets/tvbench.yaml
+sampling: {frame_budget: 8, perturbation: none, timestamp_mode: positional}
+selection: {split: all, max_samples: null, stratify_by: dim, seed: 42}

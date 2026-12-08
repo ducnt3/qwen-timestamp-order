@@ -1,0 +1,30 @@
+# GPU job runner + optional MLflow UI. Data lives on the host at ${RESEARCH_LAB_DATA:-./data}.
+services:
+  lab:
+    image: research-lab:gpu
+    build:
+      context: ..   # workspace root, so lab-core is in the build context
+      dockerfile: temporal-vlm-research/Dockerfile
+      args: {GIT_COMMIT: "${GIT_COMMIT:-unknown}", GIT_DIRTY: "${GIT_DIRTY:-unknown}", LAB_CORE_COMMIT: "${LAB_CORE_COMMIT:-unknown}", LAB_CORE_DIRTY: "${LAB_CORE_DIRTY:-unknown}"}
+    ipc: host
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"   # host-owned outputs and HF cache files
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+    environment:
+      RESEARCH_LAB_DATA: /data
+      HF_HOME: /hf
+      HOME: /tmp
+      RESEARCH_LAB_IMAGE_DIGEST: "${RESEARCH_LAB_IMAGE_DIGEST:-}"
+    volumes:
+      - ./results:/work/temporal-vlm-research/results
+      - ./mlruns:/work/temporal-vlm-research/mlruns
+      - ${RESEARCH_LAB_DATA:-./data}:/data
+      - ${HF_HOME_HOST:-~/.cache/huggingface}:/hf
+  mlflow:
+    image: research-lab:gpu
+    profiles: [ui]
+    entrypoint: ["mlflow", "ui", "--host", "0.0.0.0", "--port", "5000", "--backend-store-uri", "sqlite:////work/temporal-vlm-research/mlruns/mlflow.db"]
+    ports: ["127.0.0.1:5000:5000"]
+    volumes: ["./mlruns:/work/temporal-vlm-research/mlruns", "./results:/work/temporal-vlm-research/results"]

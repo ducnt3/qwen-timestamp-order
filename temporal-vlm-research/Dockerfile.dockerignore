@@ -1,0 +1,17 @@
+# Paths are relative to the build context, which is the workspace root (papers/).
+*
+!lab-core
+!temporal-vlm-research
+**/.git
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.DS_Store
+temporal-vlm-research/data
+temporal-vlm-research/results
+temporal-vlm-research/mlruns
+temporal-vlm-research/mlflow.db
+temporal-vlm-research/paper
+temporal-vlm-research/plans
+temporal-vlm-research/research

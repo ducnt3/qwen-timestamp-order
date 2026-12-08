@@ -1,0 +1,448 @@
+{
+  "n_rows": 118800,
+  "n_invalid": 9621,
+  "invalid_by_condition": [
+    {
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "condition": "chrono-tsnone",
+      "n": 654
+    },
+    {
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "condition": "chrono-tsnone",
+      "n": 630
+    },
+    {
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "condition": "reverse_blocks-tssource",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "condition": "chrono-tsnone",
+      "n": 574
+    },
+    {
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "condition": "chrono-tsnone",
+      "n": 483
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "chrono-tsnone",
+      "n": 782
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "chrono-tspositional",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "reverse-tspositional",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "reverse-tssource",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "reverse_blocks-tspositional",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "reverse_blocks-tssource",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "shuffle-tspositional-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "shuffle-tssource-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "shuffle_blocks-tspositional-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "condition": "shuffle_blocks-tssource-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "condition": "chrono-tsnone",
+      "n": 896
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "condition": "reverse-tssource",
+      "n": 3
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "condition": "reverse_blocks-tssource",
+      "n": 3
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "condition": "shuffle-tssource-s1",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "condition": "chrono-tsnone",
+      "n": 897
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "condition": "reverse-tssource",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "condition": "shuffle-tssource-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "condition": "chrono-tsnone",
+      "n": 889
+    },
+    {
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "condition": "reverse-tssource",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "chrono-tsnone",
+      "n": 647
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "chrono-tspositional",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "reverse-tspositional",
+      "n": 3
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "reverse-tssource",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "reverse_blocks-tspositional",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "reverse_blocks-tssource",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "shuffle-tspositional-s1",
+      "n": 3
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "shuffle-tssource-s1",
+      "n": 3
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "shuffle_blocks-tspositional-s1",
+      "n": 2
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "condition": "shuffle_blocks-tssource-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "condition": "chrono-tsnone",
+      "n": 899
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "condition": "reverse_blocks-tssource",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "condition": "shuffle-tssource-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "condition": "shuffle_blocks-tssource-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "chrono-tsnone",
+      "n": 908
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "chrono-tspositional",
+      "n": 8
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "reverse-tspositional",
+      "n": 6
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "reverse-tssource",
+      "n": 14
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "reverse_blocks-tspositional",
+      "n": 5
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "reverse_blocks-tssource",
+      "n": 12
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "shuffle-tspositional-s1",
+      "n": 12
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "shuffle-tssource-s1",
+      "n": 16
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "shuffle_blocks-tspositional-s1",
+      "n": 6
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "condition": "shuffle_blocks-tssource-s1",
+      "n": 13
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "chrono-tsnone",
+      "n": 934
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "chrono-tspositional",
+      "n": 16
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "reverse-tspositional",
+      "n": 23
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "reverse-tssource",
+      "n": 47
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "reverse_blocks-tspositional",
+      "n": 18
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "reverse_blocks-tssource",
+      "n": 46
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "shuffle-tspositional-s1",
+      "n": 14
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "shuffle-tssource-s1",
+      "n": 52
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "shuffle_blocks-tspositional-s1",
+      "n": 20
+    },
+    {
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "condition": "shuffle_blocks-tssource-s1",
+      "n": 55
+    }
+  ],
+  "top_invalid_responses": {
+    "Based on the sequence of images provided, we can observe a clear progression of ": 80,
+    "To determine the correct order of events, let's analyze the sequence of images p": 80,
+    "Based on the sequence of images provided, we can observe the following actions:\n": 63,
+    "Based on the provided images, we can determine the sequence of events by observi": 48,
+    "Based on the sequence of images provided, we can observe the following progressi": 47,
+    "Based on the sequence of images provided, we can observe the following:\n\n- The f": 46,
+    "Based on the sequence of images provided, we can observe a clear progression in ": 43,
+    "Based on the provided images, we can determine the sequence of events.\n\n- The fi": 40,
+    "Based on the sequence of images provided, we can observe the progression of the ": 37,
+    "To determine the correct order of events, let's analyze the sequence shown in th": 34,
+    "Based on the sequence of images provided, we can determine the order of events:\n": 31,
+    "To determine the correct order of events, let's analyze the sequence of actions ": 27,
+    "Based on the sequence of images provided, we can observe the following:\n\n-   The": 26,
+    "Based on the sequence of images provided, we can analyze the camera's movement b": 24,
+    "Based on the sequence of images, we can observe the following:\n\n- The first imag": 24
+  },
+  "ref_error_rate_by_dim": [
+    {
+      "model": "qwen3.5-2b",
+      "dim": "action",
+      "error_rate": 0.0327
+    },
+    {
+      "model": "qwen3.5-2b",
+      "dim": "attribute_change",
+      "error_rate": 0.3333
+    },
+    {
+      "model": "qwen3.5-2b",
+      "dim": "direction",
+      "error_rate": 0.5229
+    },
+    {
+      "model": "qwen3.5-2b",
+      "dim": "order",
+      "error_rate": 0.2411
+    },
+    {
+      "model": "qwen3.5-2b",
+      "dim": "speed",
+      "error_rate": 0.4583
+    },
+    {
+      "model": "qwen3.5-4b",
+      "dim": "action",
+      "error_rate": 0.0327
+    },
+    {
+      "model": "qwen3.5-4b",
+      "dim": "attribute_change",
+      "error_rate": 0.25
+    },
+    {
+      "model": "qwen3.5-4b",
+      "dim": "direction",
+      "error_rate": 0.5157
+    },
+    {
+      "model": "qwen3.5-4b",
+      "dim": "order",
+      "error_rate": 0.1802
+    },
+    {
+      "model": "qwen3.5-4b",
+      "dim": "speed",
+      "error_rate": 0.3986
+    },
+    {
+      "model": "qwen3.5-9b",
+      "dim": "action",
+      "error_rate": 0.0198
+    },
+    {
+      "model": "qwen3.5-9b",
+      "dim": "attribute_change",
+      "error_rate": 0.2043
+    },
+    {
+      "model": "qwen3.5-9b",
+      "dim": "direction",
+      "error_rate": 0.5171
+    },
+    {
+      "model": "qwen3.5-9b",
+      "dim": "order",
+      "error_rate": 0.2259
+    },
+    {
+      "model": "qwen3.5-9b",
+      "dim": "speed",
+      "error_rate": 0.4125
+    }
+  ]
+}

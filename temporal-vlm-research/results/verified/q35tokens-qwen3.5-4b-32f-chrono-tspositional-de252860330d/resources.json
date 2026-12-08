@@ -1,0 +1,16 @@
+{
+  "device": {
+    "device": "cuda",
+    "gpu_model": "NVIDIA GeForce RTX 4090",
+    "gpu_count": 1,
+    "torch": "2.15.0+cu132",
+    "cuda_runtime": "13.2"
+  },
+  "peak_vram_bytes": 10122668032,
+  "gpu_seconds_this_session": 647.676307950067,
+  "wall_seconds": 783.0950778940023,
+  "n_attempted_this_session": 990,
+  "gpu_util_mean_pct": 81.39276485788113,
+  "gpu_util_samples": 387,
+  "gpu_mem_used_max_mib": 10716.0
+}

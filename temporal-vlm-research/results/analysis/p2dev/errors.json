@@ -1,0 +1,83 @@
+{
+  "n_rows": 99120,
+  "n_invalid": 0,
+  "invalid_by_condition": [],
+  "top_invalid_responses": {},
+  "ref_error_rate_by_dim": [
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "action",
+      "error_rate": 0.0291
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "attribute_change",
+      "error_rate": 0.3578
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "direction",
+      "error_rate": 0.5109
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "order",
+      "error_rate": 0.3405
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "speed",
+      "error_rate": 0.5639
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "action",
+      "error_rate": 0.0174
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "attribute_change",
+      "error_rate": 0.2696
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "direction",
+      "error_rate": 0.5219
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "order",
+      "error_rate": 0.2571
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "speed",
+      "error_rate": 0.4562
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "action",
+      "error_rate": 0.0203
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "attribute_change",
+      "error_rate": 0.2623
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "direction",
+      "error_rate": 0.5266
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "order",
+      "error_rate": 0.2548
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "speed",
+      "error_rate": 0.4197
+    }
+  ]
+}

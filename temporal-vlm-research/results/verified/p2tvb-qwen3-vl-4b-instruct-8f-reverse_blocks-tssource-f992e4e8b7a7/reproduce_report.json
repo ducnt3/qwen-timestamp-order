@@ -1,0 +1,10 @@
+{
+  "run_a": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7",
+  "run_b": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7-repro-20261119T045022",
+  "n_common": 1550,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.32903225806451614,
+  "accuracy_b": 0.32903225806451614
+}

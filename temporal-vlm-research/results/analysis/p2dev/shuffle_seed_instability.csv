@@ -1,0 +1,13 @@
+model,frame_budget,n_seeds,answer_instability
+qwen3-vl-2b-instruct,4,3,0.22542372881355932
+qwen3-vl-2b-instruct,8,3,0.21694915254237288
+qwen3-vl-2b-instruct,16,3,0.1864406779661017
+qwen3-vl-2b-instruct,32,3,0.1711864406779661
+qwen3-vl-4b-instruct,4,3,0.25254237288135595
+qwen3-vl-4b-instruct,8,3,0.21864406779661016
+qwen3-vl-4b-instruct,16,3,0.19661016949152543
+qwen3-vl-4b-instruct,32,3,0.17288135593220338
+qwen3-vl-8b-instruct,4,3,0.28983050847457625
+qwen3-vl-8b-instruct,8,3,0.25084745762711863
+qwen3-vl-8b-instruct,16,3,0.22033898305084745
+qwen3-vl-8b-instruct,32,3,0.1694915254237288

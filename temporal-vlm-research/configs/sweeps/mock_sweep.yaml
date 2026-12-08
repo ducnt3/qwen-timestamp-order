@@ -1,0 +1,16 @@
+sweep_name: mocksweep
+model_config_paths: [configs/models/mock.yaml]
+dataset_config_path: configs/datasets/mock.yaml
+frame_budgets: [4, 8]
+conditions:
+  - {perturbation: none, timestamp_mode: positional}
+  - {perturbation: none, timestamp_mode: none}
+  - {perturbation: reverse, timestamp_mode: positional}
+  - {perturbation: reverse, timestamp_mode: source}
+  - {perturbation: reverse, timestamp_mode: none}
+  - {perturbation: shuffle, timestamp_mode: positional, seed: 1}
+  - {perturbation: shuffle, timestamp_mode: source, seed: 1}
+  - {perturbation: shuffle, timestamp_mode: none, seed: 1}
+  - {perturbation: shuffle, timestamp_mode: positional, seed: 2}
+selection: {split: all, max_samples: null}
+mlflow_experiment: mock

@@ -1,0 +1,13 @@
+# Amendment 2, R3 (exploratory): Qwen3.5 timestamp removal with a 128-token answer budget.
+sweep_name: q35tokens
+model_config_paths:
+  - configs/models/qwen3_5_2b.yaml
+  - configs/models/qwen3_5_4b.yaml
+  - configs/models/qwen3_5_9b.yaml
+dataset_config_path: configs/datasets/tempcompass.yaml
+frame_budgets: [8, 32]
+conditions:
+  - {perturbation: none, timestamp_mode: positional}
+  - {perturbation: none, timestamp_mode: none}
+selection: {split: test, max_samples: null, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 128, do_sample: false}

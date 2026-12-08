@@ -1,0 +1,1166 @@
+{
+  "sweep_name": "p2test",
+  "config": {
+    "sweep_name": "p2test",
+    "paper": "paper1",
+    "model_config_paths": [
+      "configs/models/qwen3_vl_4b_instruct.yaml",
+      "configs/models/qwen3_vl_2b_instruct.yaml",
+      "configs/models/qwen3_vl_8b_instruct.yaml"
+    ],
+    "dataset_config_path": "configs/datasets/tempcompass.yaml",
+    "frame_budgets": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "conditions": [
+      {
+        "perturbation": "none",
+        "timestamp_mode": "positional",
+        "seed": 42
+      },
+      {
+        "perturbation": "none",
+        "timestamp_mode": "none",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse",
+        "timestamp_mode": "positional",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse",
+        "timestamp_mode": "source",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse_blocks",
+        "timestamp_mode": "positional",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse_blocks",
+        "timestamp_mode": "source",
+        "seed": 42
+      },
+      {
+        "perturbation": "shuffle",
+        "timestamp_mode": "positional",
+        "seed": 1
+      },
+      {
+        "perturbation": "shuffle",
+        "timestamp_mode": "source",
+        "seed": 1
+      },
+      {
+        "perturbation": "shuffle_blocks",
+        "timestamp_mode": "positional",
+        "seed": 1
+      },
+      {
+        "perturbation": "shuffle_blocks",
+        "timestamp_mode": "source",
+        "seed": 1
+      }
+    ],
+    "selection": {
+      "split": "test",
+      "max_samples": null,
+      "stratify_by": "dim",
+      "seed": 42
+    },
+    "decoding": {
+      "temperature": 0.0,
+      "max_new_tokens": 32,
+      "do_sample": false
+    },
+    "prompt_template_version": "v1",
+    "mlflow_experiment": "temporal-vlm-phase2"
+  },
+  "runs": [
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-chrono-tspositional-e8f55f3e7403",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-chrono-tsnone-d52663b61777",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse-tspositional-943832ba880c",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse-tssource-dd02a0150ac6",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse_blocks-tspositional-8392a1d21081",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse_blocks-tssource-5c72f6049539",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle-tspositional-s1-d859026910c2",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle-tssource-s1-819a2be873b7",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle_blocks-tspositional-s1-e4e4f36d1ee2",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle_blocks-tssource-s1-b8728147ce51",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-chrono-tspositional-91d6b38ef808",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-chrono-tsnone-32e0d0cb1f5c",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse-tspositional-8f40077cce32",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse-tssource-057702ede19c",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse_blocks-tspositional-f702e151ad5c",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-24814b878985",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle-tspositional-s1-7688469fe3df",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle-tssource-s1-53f700bf07fb",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle_blocks-tspositional-s1-cb67cdc102fe",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle_blocks-tssource-s1-e0d820fc0634",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-chrono-tspositional-56b7a185efb2",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-chrono-tsnone-3cb250e5c29f",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse-tspositional-06e102ab0505",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse-tssource-5cfacaffa610",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse_blocks-tspositional-42f7139668b0",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse_blocks-tssource-90b1496bb87b",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle-tspositional-s1-6d8cb1b961ba",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle-tssource-s1-449d38da4234",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tspositional-s1-036f057bb01a",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tssource-s1-f3d3e5175bc5",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-chrono-tspositional-aeb1a2bb7830",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-chrono-tsnone-34bf7b04e1af",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse-tspositional-c4d84fdc524b",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse-tssource-d22da6463188",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse_blocks-tspositional-539c006a0c39",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse_blocks-tssource-b76a439f664c",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle-tspositional-s1-b2005d2043fe",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle-tssource-s1-1f05e18493d4",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle_blocks-tspositional-s1-fdeb3060f048",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle_blocks-tssource-s1-86773fe3042d",
+      "model": "qwen3-vl-4b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-chrono-tspositional-5c9f67b5d93d",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-chrono-tsnone-fe83f049838c",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse-tspositional-8bf2b2adef6e",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse-tssource-0ebdf4e216c9",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse_blocks-tspositional-e2195d4eed60",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse_blocks-tssource-5b2c3a29a416",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle-tspositional-s1-c8d59606729e",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle-tssource-s1-e80a4ef11a1c",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle_blocks-tspositional-s1-6f8005fb0650",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle_blocks-tssource-s1-72e266a6b5ea",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-chrono-tsnone-a6cb49524486",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse-tspositional-24ffe7e62a8c",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse-tssource-511aae7f1d34",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse_blocks-tspositional-982ec2b3a6ad",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse_blocks-tssource-507ee93dd786",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle-tspositional-s1-f6dc452b9260",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle-tssource-s1-775e76b495e3",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle_blocks-tspositional-s1-895871f7063f",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle_blocks-tssource-s1-b810878699c7",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-chrono-tspositional-85c0351692ef",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-chrono-tsnone-a71b65ff4076",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse-tspositional-a1ec6f608b8f",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse-tssource-1edba6edde31",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse_blocks-tspositional-ecd2de92ddfc",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse_blocks-tssource-38f3ecd1f555",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle-tspositional-s1-f981aef45331",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle-tssource-s1-51e1a67b30dd",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle_blocks-tspositional-s1-6891640198df",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle_blocks-tssource-s1-9747d1e90d70",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-chrono-tspositional-8f85ca11fc7c",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-chrono-tsnone-e76c0b37bf02",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse-tspositional-56001c65b91f",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse-tssource-a5632df65f95",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse_blocks-tspositional-80cbce003ef2",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse_blocks-tssource-87136f8bf37a",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle-tspositional-s1-a0a929ccca85",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle-tssource-s1-00c3b0daa175",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle_blocks-tspositional-s1-04be905f388b",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle_blocks-tssource-s1-a35c1c74db10",
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-chrono-tspositional-129e909bb3c5",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-chrono-tsnone-2c8ba30e69c8",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse-tspositional-3e25149232a4",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse-tssource-93fb988a7795",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse_blocks-tspositional-ecea2b36e163",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse_blocks-tssource-0c1000aebe86",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle-tspositional-s1-6e741a322259",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle-tssource-s1-96907b2b08cc",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle_blocks-tspositional-s1-7044ed5dbc71",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle_blocks-tssource-s1-d04bee2e6d7b",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-chrono-tspositional-5792ef0cb2e7",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-chrono-tsnone-4e5d6e66fd88",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse-tspositional-6bdd1a7cae59",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse-tssource-80b10e5d117d",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse_blocks-tspositional-dccc5c2b55a6",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse_blocks-tssource-46733cacb92e",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle-tspositional-s1-fcd3964a84e0",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle-tssource-s1-9b5e482567d3",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle_blocks-tspositional-s1-6c4738c3f904",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle_blocks-tssource-s1-f706bb7f42ea",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-chrono-tspositional-5b49fc7114e5",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-chrono-tsnone-9c43f3db2ff1",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse-tspositional-c1a41ba14b03",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse-tssource-756d30f82175",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse_blocks-tspositional-bb32e12271e0",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse_blocks-tssource-95c50a9d356d",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle-tspositional-s1-1114809cb331",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle-tssource-s1-e702bc32f2ce",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle_blocks-tspositional-s1-559100bffe05",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle_blocks-tssource-s1-6b7c7ca0b501",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-chrono-tspositional-5d2e034f5575",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-chrono-tsnone-1f9136c72ab9",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse-tssource-e5ac8772c773",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse_blocks-tspositional-4f500f267be4",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse_blocks-tssource-b88ce4baf3a4",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle-tspositional-s1-8b905eada661",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle-tssource-s1-467d77783ccc",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle_blocks-tspositional-s1-71065ba598ac",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-20fb8736bc66",
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    }
+  ]
+}

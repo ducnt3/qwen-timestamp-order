@@ -1,0 +1,9 @@
+# Verified 2026-11-15 via https://huggingface.co/api/models/Qwen/Qwen3-VL-2B-Instruct
+name: qwen3-vl-2b-instruct
+adapter: qwen3_vl
+hf_id: Qwen/Qwen3-VL-2B-Instruct
+revision: 89644892e4d85e24eaac8bacfd4f463576704203
+license: apache-2.0
+dtype: bfloat16
+max_pixels_per_frame: 200704
+min_pixels_per_frame: 16384

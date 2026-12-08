@@ -1,0 +1,54 @@
+{
+  "scorer_version": "mc-rule-v1",
+  "n_predictions": 990,
+  "n_errors": 0,
+  "n_scored": 990,
+  "accuracy": 0.5656565656565656,
+  "accuracy_ci95": [
+    0.527427186785858,
+    0.6068974991692614
+  ],
+  "ci_method": "cluster_bootstrap(group_id,n=2000)",
+  "invalid_rate": 0.0,
+  "accuracy_valid_only": 0.5656565656565656,
+  "n_videos": 255,
+  "n_groups": 132,
+  "by_dim": {
+    "action": {
+      "n": 252,
+      "accuracy": 0.9523809523809523,
+      "invalid_rate": 0.0
+    },
+    "attribute_change": {
+      "n": 186,
+      "accuracy": 0.45698924731182794,
+      "invalid_rate": 0.0
+    },
+    "direction": {
+      "n": 175,
+      "accuracy": 0.3942857142857143,
+      "invalid_rate": 0.0
+    },
+    "order": {
+      "n": 197,
+      "accuracy": 0.43147208121827413,
+      "invalid_rate": 0.0
+    },
+    "speed": {
+      "n": 180,
+      "accuracy": 0.45,
+      "invalid_rate": 0.0
+    }
+  },
+  "latency_p50_s": 0.11403188953408971,
+  "latency_p95_s": 0.19292837803368454,
+  "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle-tspositional-s1-f6dc452b9260",
+  "n_selected": 990,
+  "complete": true,
+  "peak_vram_gib": 4.156309604644775,
+  "gpu_seconds_per_question": 0.10556011329266252,
+  "est_usd_per_1000_questions": null,
+  "mean_video_tokens": 752.8484848484849,
+  "evaluated_at": "2026-11-15T20:01:47+00:00",
+  "mlflow_run_id": "70ae08716d384e2cafca941a5cfc642c"
+}

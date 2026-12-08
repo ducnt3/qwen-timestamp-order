@@ -1,0 +1,11 @@
+# 3-sample check that timestamp_mode none strips timestamp text for Qwen3.5.
+run_name: smoke-qwen35-2b-8f-tsnone
+paper: paper1
+model_config_path: configs/models/qwen3_5_2b.yaml
+dataset_config_path: configs/datasets/tempcompass.yaml
+sampling: {frame_budget: 8, strategy: uniform, perturbation: none, timestamp_mode: none, seed: 42}
+selection: {split: dev, max_samples: 3, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 32, do_sample: false}
+prompt_template_version: v1
+seed: 42
+gpu_hourly_rate_usd: null   # owned hardware; set an electricity/amortisation rate if wanted

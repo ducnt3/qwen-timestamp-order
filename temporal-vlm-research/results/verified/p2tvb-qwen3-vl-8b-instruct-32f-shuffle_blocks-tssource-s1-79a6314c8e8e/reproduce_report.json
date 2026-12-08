@@ -1,0 +1,10 @@
+{
+  "run_a": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e",
+  "run_b": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e-repro-20261119T051700",
+  "n_common": 1550,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.4638709677419355,
+  "accuracy_b": 0.4638709677419355
+}

@@ -1,0 +1,606 @@
+{
+ "promoted_at": "2026-11-21",
+ "basis": "complete Qwen3.5 TempCompass sweep q35test (120 cells, commit 8871faa, git_dirty false). Not re-executed: GPU host failed repeatedly (deviation D1); owner approved promotion without reproduce on 2026-11-21. Checked offline: summary accuracy/invalid rate equal scores.csv, scores rows = selection, 0 errors, no duplicate predictions. Rescoring against the dataset manifest pending (manifest on host). Determinism of the pipeline under greedy decoding is shown by the Qwen3-VL reproductions (index_phase2.json). Raw predictions/manifests stay local (licence)",
+ "runs": [
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-chrono-tsnone-e4b9798e7854",
+   "sweep": "q35test",
+   "predictions_sha256": "2843d230c980dd29970861c5b34b45019f6303d8baccee54345b12327f244dbc"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-chrono-tspositional-cc830a7fbbf4",
+   "sweep": "q35test",
+   "predictions_sha256": "029001121546046cdbdb56cc5fc7f07dcff984956e2be299008b6b22bd794f41"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-reverse-tspositional-5cc2ce6fe03e",
+   "sweep": "q35test",
+   "predictions_sha256": "d39f2b669e2637698a73f6a03f86ec60213cba295f111707933e10b77ccb4868"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-reverse-tssource-870e3690a3d0",
+   "sweep": "q35test",
+   "predictions_sha256": "64c4dcf6dd0c9f57d3f81c5684ddcf76f3a9e87bd51f5bc04db58afab173f698"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-reverse_blocks-tspositional-a43feb457173",
+   "sweep": "q35test",
+   "predictions_sha256": "5ae51d52d7014f8c4d2c9fa4194e8b7cdc38c143c2af081413a28e5e417c7b5c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-reverse_blocks-tssource-71b07dfe4b02",
+   "sweep": "q35test",
+   "predictions_sha256": "1dadaf038cdfd69e0aece7e0d30e1b6805b133b6627dca56abb8748e4ed21fd2"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-shuffle-tspositional-s1-6cf9379d43ae",
+   "sweep": "q35test",
+   "predictions_sha256": "77972772959dff67b27465aafc6586dbc92a17f1ab3eb9b4d20427aff4ff8229"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-shuffle-tssource-s1-ade7ed0ad983",
+   "sweep": "q35test",
+   "predictions_sha256": "b37c1bb2d646776be24805f565e35386edc91c342cb0f167f4f77ddf0116e1e0"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-shuffle_blocks-tspositional-s1-a025567badbd",
+   "sweep": "q35test",
+   "predictions_sha256": "f111b31e40c385ac8117926378b9fe11be76d4fffb3feb6eba2af52e198f4b23"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-16f-shuffle_blocks-tssource-s1-40d5dd488639",
+   "sweep": "q35test",
+   "predictions_sha256": "391f2600b40d66110314416bf8ecafebc088177aa415dfe4fb5073fc092c27f0"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-chrono-tsnone-f2be592bbdf0",
+   "sweep": "q35test",
+   "predictions_sha256": "9ac3aa7c09ecdac44cb6b286035c2bf3fd673f345f717f040804022ea810ea9c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-chrono-tspositional-bf5507115636",
+   "sweep": "q35test",
+   "predictions_sha256": "1c54298750d565aaa84ca3f88671db1750026b5d1b3ae66778414496556ac0dc"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-reverse-tspositional-039faaf588a0",
+   "sweep": "q35test",
+   "predictions_sha256": "45fc37dd426ce8f03e753e33b46582a47a8b845ed80f845f73f69e9851d53531"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-reverse-tssource-775cd36359c6",
+   "sweep": "q35test",
+   "predictions_sha256": "fc59fac2cfc487ca49588cce30e56b1840be7b13cfa4a111f9127bb5926cb092"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-reverse_blocks-tspositional-1c78c7c4b8e1",
+   "sweep": "q35test",
+   "predictions_sha256": "a019d57586071ae97003a42168476f35bc35a2b382a8157a717bbc123bb03426"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-reverse_blocks-tssource-bea36dd4ada9",
+   "sweep": "q35test",
+   "predictions_sha256": "07947f7c82f92391667314492c1b10459761851e719fefffe3032b1c9eba4db7"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-shuffle-tspositional-s1-91d8f3509032",
+   "sweep": "q35test",
+   "predictions_sha256": "5daf4b04ccd8d04de5acc89f4b527e7c2f3c2f55c8e63a05f1b05990faa15616"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-shuffle-tssource-s1-0bdc8295182c",
+   "sweep": "q35test",
+   "predictions_sha256": "ef1a3db8570bb4a8e56bd3dce9de87feaa25b142ff6fc1c805897e3d62add533"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-shuffle_blocks-tspositional-s1-095e3f00a1aa",
+   "sweep": "q35test",
+   "predictions_sha256": "210d21a5ffaec7dfd2d408ced97a2d0de692fd2ba9da8a61009feb1cd1d117c3"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-32f-shuffle_blocks-tssource-s1-446d1facb817",
+   "sweep": "q35test",
+   "predictions_sha256": "5d4833875e5df02c833131cb6719115060bcdf6f0899c4e80935b435be34e668"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-chrono-tsnone-3d541a7119fd",
+   "sweep": "q35test",
+   "predictions_sha256": "e77972439b73f7ebe92a7e204e88ef10932945c19a934d4c6e651ed3a08a065f"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-chrono-tspositional-9479d75cfd24",
+   "sweep": "q35test",
+   "predictions_sha256": "a743215b65608da8dac429e0567c1eb425643a5c5200d2aa5758d12f0aa67a3d"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-reverse-tspositional-dade39cfdf1b",
+   "sweep": "q35test",
+   "predictions_sha256": "99e35dfb1f8d7ccb62b2a7dab3b256e07f752ee3ff7ebb47f5192a70b596438f"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-reverse-tssource-3a0be4a22b75",
+   "sweep": "q35test",
+   "predictions_sha256": "3a6696ad26e19518072f41ac77abf2dc244c8387f2e0eb8a0b18c3a927e9f64a"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-reverse_blocks-tspositional-88bbcf5e1ee7",
+   "sweep": "q35test",
+   "predictions_sha256": "5e5c44f0b1c81364f3a5140c7ece7cdb7c182ca2982e5545793a1bc9f02c3933"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-reverse_blocks-tssource-b4c923fc655c",
+   "sweep": "q35test",
+   "predictions_sha256": "03bd8d8dca33b5959fa935cf8ab6c0116d56721fd367204b7f1d1f43567b89a7"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-shuffle-tspositional-s1-3daa832c7111",
+   "sweep": "q35test",
+   "predictions_sha256": "dc1d8ee6a51d7b5ab250dc00ae045d1aa7c600a50db1a2e71cf26bc7c937526b"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-shuffle-tssource-s1-ad239a6ae8d2",
+   "sweep": "q35test",
+   "predictions_sha256": "1a260483608b7240ddb7652b91c28624f44e6578c189ba52740eb0c820e3639e"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-shuffle_blocks-tspositional-s1-fc15deb4af53",
+   "sweep": "q35test",
+   "predictions_sha256": "1ef771abe88bb8104cc80754d94fa87195902b638170d8ca348c2395e14613a5"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-4f-shuffle_blocks-tssource-s1-0edf5156928e",
+   "sweep": "q35test",
+   "predictions_sha256": "f9a541ad91ae574563a5b3ebb441cb0b21a52fadcbb600c944b60ecc4018891e"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-chrono-tsnone-5c043cf579c4",
+   "sweep": "q35test",
+   "predictions_sha256": "06a02af9a0203a168557a0942e5936e3d601bbc6e5392a33cd557dc6d4090185"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-chrono-tspositional-f3a00490d4ea",
+   "sweep": "q35test",
+   "predictions_sha256": "263ddfffa71005985028a706ec23cc403f3ad7abb1bc2ead167d80dbe1ade61d"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-reverse-tspositional-15b333243b4d",
+   "sweep": "q35test",
+   "predictions_sha256": "27d7bef1990c54f154bb4533c3180784742b3670fcd564a92273c23f37b22829"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-reverse-tssource-e839098618a0",
+   "sweep": "q35test",
+   "predictions_sha256": "88952c5b0f57a5a9e4c2f1ffd3fab97f4647e7a2e17a7904e8fa84448d6bdc81"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-reverse_blocks-tspositional-1d148b86dbd3",
+   "sweep": "q35test",
+   "predictions_sha256": "ba7d09d6c7d157a96984b66ba5884ee929f0797e2c2ace8368953dd7f4b2479d"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-reverse_blocks-tssource-956beaf89638",
+   "sweep": "q35test",
+   "predictions_sha256": "c629b3a222ec54615dff374aefa74d77727e83fc20a7b4f649ca10645a793e1c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-shuffle-tspositional-s1-d6b8e17470c1",
+   "sweep": "q35test",
+   "predictions_sha256": "5e5aa9e73fd34eb91afd53464091ed753b7952fc462468dea52dd288f1d25c59"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-shuffle-tssource-s1-3daad1b6014c",
+   "sweep": "q35test",
+   "predictions_sha256": "599d5d6e58ab50a9f5130caf873ee60c49c7f1ce8c676660a5749d6be5669ee5"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-shuffle_blocks-tspositional-s1-63a17d7f0b63",
+   "sweep": "q35test",
+   "predictions_sha256": "0026a6fc7165b5b90b828c1152aa45c42564ee9605f6f36f75e17fa37862c30b"
+  },
+  {
+   "run_id": "q35test-qwen3.5-2b-8f-shuffle_blocks-tssource-s1-982269b0ce92",
+   "sweep": "q35test",
+   "predictions_sha256": "230a32f6ba54a316bc1f2aeed06c79ef7833c63dad7bc547aeeca027d96bec6f"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-chrono-tsnone-1516c982d1fe",
+   "sweep": "q35test",
+   "predictions_sha256": "38ed874675bb565aad226228f310f8ecdc0a90156219d2605fa31104499c4bf6"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-chrono-tspositional-dd85a8a10c48",
+   "sweep": "q35test",
+   "predictions_sha256": "efaafd2bc45472b2e56591a0b15d5bbcefb18b4cd26d35d771bd8690fd617dfc"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-reverse-tspositional-50d98aaebf5f",
+   "sweep": "q35test",
+   "predictions_sha256": "fcfa515a689014e1c4789de7d48e9ced028e9e5c29fe79eb1462f271346dc038"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-reverse-tssource-548c3a3a374a",
+   "sweep": "q35test",
+   "predictions_sha256": "9a8070bf195715e238774559c96bd435256cb35eb779ad832df95eba20affc6b"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-reverse_blocks-tspositional-cd91cbce9f70",
+   "sweep": "q35test",
+   "predictions_sha256": "0225f496c6852cd5a197d066f852e34376265cfbbbe28daf945ff57ff1a52983"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-reverse_blocks-tssource-7bb3f3b21cf5",
+   "sweep": "q35test",
+   "predictions_sha256": "daa07f69e6ed958757b5129e74a37af0367a85ea06c74f2c06efee2a52f6d4d6"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-shuffle-tspositional-s1-bc7009e03607",
+   "sweep": "q35test",
+   "predictions_sha256": "02db9731e6ea8efc0a178f77b1c762bb35e2bfa1cad9463466a866b54f2f217a"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-shuffle-tssource-s1-cfc75cf9c5b5",
+   "sweep": "q35test",
+   "predictions_sha256": "e110976bffaa36691780a88cdeb3c767ad323d4a3db28b32bf0cd1c05896fd64"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-shuffle_blocks-tspositional-s1-e4b4646d29fb",
+   "sweep": "q35test",
+   "predictions_sha256": "89f94300b6640877ba768120e8204ca560c072a428e71b8626584f16d8e19167"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-16f-shuffle_blocks-tssource-s1-1349849420cd",
+   "sweep": "q35test",
+   "predictions_sha256": "492819ec5bb911a722ee31242c0ac077dffae1cc5d54b415f7e23d6f5a51e158"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-chrono-tsnone-16223dec17c7",
+   "sweep": "q35test",
+   "predictions_sha256": "152d79ede60279d5ef36e66908cf0c22ff5b9a0bbe26300ef95f292103a6c202"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-chrono-tspositional-0ba2abf264c7",
+   "sweep": "q35test",
+   "predictions_sha256": "ff3e1c50be9d14b6724912924f5a048532af257c6d0e0c386fd7b7626b23fff6"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-reverse-tspositional-3ae03497bb18",
+   "sweep": "q35test",
+   "predictions_sha256": "c1cdf4258b4d5d1d440918ab9b49b714285c167ac0e1b399d7b7dc9754873118"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-reverse-tssource-3640e408890e",
+   "sweep": "q35test",
+   "predictions_sha256": "b4e565f54ee8e398f384abbc4b495165afa5ba4ede9835e0332d8fee1800736e"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-reverse_blocks-tspositional-e201c994c779",
+   "sweep": "q35test",
+   "predictions_sha256": "19ce4588f811d9fc7ee49c549936e31fd6bc61d9ea2b23ea687d7eacf317d001"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-reverse_blocks-tssource-3d84d1ef0131",
+   "sweep": "q35test",
+   "predictions_sha256": "9eab0a654f3388856e58b6b5deab6b414d5dc42ab586b0af8c9d6e191535fecb"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-shuffle-tspositional-s1-c2251dabe93c",
+   "sweep": "q35test",
+   "predictions_sha256": "4f3d537bfde4db2b87e1d595b8090fc410b6bb0c38e14c7da04df6ac9762bd07"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-shuffle-tssource-s1-064f93850255",
+   "sweep": "q35test",
+   "predictions_sha256": "053b45482317f8f06ede20968888b48b1c8e9caa83468cc3967103ed7d5d080c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-shuffle_blocks-tspositional-s1-f2647780a7fa",
+   "sweep": "q35test",
+   "predictions_sha256": "01b7cda6b451f29a5f552c62323e7189d988cfc3fa517ed8d8db8ddb29cf2f4b"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-32f-shuffle_blocks-tssource-s1-1c7f878f2173",
+   "sweep": "q35test",
+   "predictions_sha256": "a42c7a5eb093323a255ef308c7a33747e614e50967f786343d36d717f81ee307"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-chrono-tsnone-484b311509a8",
+   "sweep": "q35test",
+   "predictions_sha256": "36a03147fbb4f73d9cf9bb80a081e4658f4e3d0c37efa593e8f8c86cc0604c6d"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-chrono-tspositional-c9f094c97cef",
+   "sweep": "q35test",
+   "predictions_sha256": "c4524b238905423fbf01986106ca5810c68024908679abf07efb54d454b83cd0"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-reverse-tspositional-3e9c9a1e800d",
+   "sweep": "q35test",
+   "predictions_sha256": "46196283d5f16a86c4e1824ab67cab185dfee1d762f2446e2ae9f10103dece0f"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-reverse-tssource-bcb4204299e8",
+   "sweep": "q35test",
+   "predictions_sha256": "e5143c4f4dec214d866f0978131f5fb46960bc60df483a733a5ef7df3225ac44"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-reverse_blocks-tspositional-2451e14195d8",
+   "sweep": "q35test",
+   "predictions_sha256": "3af1bcc55ff7d93135f9ca24b4ecbd31807da486ea38394792313ff2b29aa27a"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-reverse_blocks-tssource-74589d68791f",
+   "sweep": "q35test",
+   "predictions_sha256": "dddc75ceadd7fe5b1b8622832e17a56225c7aed944f3b8ed04861605bb40c09d"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-shuffle-tspositional-s1-b79bb3ebeea5",
+   "sweep": "q35test",
+   "predictions_sha256": "134f0a669ae718a2fe228cd8b7e6e9e63395d22950de132d38c9f168dfd64512"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-shuffle-tssource-s1-3a8e6ac6483e",
+   "sweep": "q35test",
+   "predictions_sha256": "8fb25ca2a958b4d6642c12a927f47fa0843f087c37223c9f5d4e193827387aef"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-shuffle_blocks-tspositional-s1-42eaaf2d1bc1",
+   "sweep": "q35test",
+   "predictions_sha256": "130854d74e9658de8fbe903425178fcbf1c10ecbc9223cead0f2a65649bfeba8"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-4f-shuffle_blocks-tssource-s1-a25998353baa",
+   "sweep": "q35test",
+   "predictions_sha256": "8df5153ed4b3690959b869a5ad3fc85d4ab09685f3ad50db2092ca5394a165c8"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-chrono-tsnone-d9debf88a0fb",
+   "sweep": "q35test",
+   "predictions_sha256": "a3ae0342d6573dccf00edd9805eacf52d348b5e2e15dadaaeb158af90c6d13d1"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-chrono-tspositional-73a019b758db",
+   "sweep": "q35test",
+   "predictions_sha256": "be9bda75c28238d85f19701a19a76a11a088e3286c1ecdf33c89dcb7c7020e71"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-reverse-tspositional-9016b188c6c4",
+   "sweep": "q35test",
+   "predictions_sha256": "19eeda97e76c5b97b2937efdf16763ec89007cef72aac694252cd6c74c4b2982"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-reverse-tssource-a7e770a2cf3e",
+   "sweep": "q35test",
+   "predictions_sha256": "48a267a3bcede6e43664f22e73beb9beacb1b671fe66c6a650f68c15a3cfacb1"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-reverse_blocks-tspositional-80f04f8e0c4b",
+   "sweep": "q35test",
+   "predictions_sha256": "c63860e2be598f21d9a28d32dade318bd656f690b7ace5c5bbd67057a31e4473"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-reverse_blocks-tssource-7166f4d530e8",
+   "sweep": "q35test",
+   "predictions_sha256": "9a1e194acbd66f8ba965f04546bc2c96689f06673e53d36b5f5323fc30875bca"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-shuffle-tspositional-s1-033ce6591861",
+   "sweep": "q35test",
+   "predictions_sha256": "ac992098ca6e67b1b5f289676857f5a9c207ca66b95d6ff8057e363bccf75b66"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-shuffle-tssource-s1-ebf20e940118",
+   "sweep": "q35test",
+   "predictions_sha256": "e849dd4c9d73f3cc94e75efa734734465437154f705fb862087d5401627848d5"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-shuffle_blocks-tspositional-s1-29ad3285e509",
+   "sweep": "q35test",
+   "predictions_sha256": "efa73ee9a114c60cd0c7b79234c8a81108d4ff012c21775b6eaac0000b8287c3"
+  },
+  {
+   "run_id": "q35test-qwen3.5-4b-8f-shuffle_blocks-tssource-s1-68444e76110b",
+   "sweep": "q35test",
+   "predictions_sha256": "4b5c44274a5fc02a97d9b24869d41f5359650fa8268b30b737169524eb6c243c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-chrono-tsnone-c6eeb2740fe1",
+   "sweep": "q35test",
+   "predictions_sha256": "cff870891e1a0dcd5bbc71c8a3a411c20b0191ffe062e9f123385deeb5b48968"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-chrono-tspositional-6c6d322f469a",
+   "sweep": "q35test",
+   "predictions_sha256": "e3561d6ef6675ee31f05b57a22736a135f6a7b23b43fd0f1127009137fb38a9c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-reverse-tspositional-2b7b85f9c202",
+   "sweep": "q35test",
+   "predictions_sha256": "5f2912d746c5fb0b9160ae614ccf841e6708f6665138153bb11fa2fedc469f44"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-reverse-tssource-30ff1284c1dd",
+   "sweep": "q35test",
+   "predictions_sha256": "cc8af966d41dd9747d90b7545d859e6a7811b484e70124a3295c1daf7b33a289"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-reverse_blocks-tspositional-f1b31a762195",
+   "sweep": "q35test",
+   "predictions_sha256": "9d7d2c2fb9d8b69dafd66b1af461f5957451d7a322a86b90b4f64a6107d5a82d"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-reverse_blocks-tssource-88c2e07b2c56",
+   "sweep": "q35test",
+   "predictions_sha256": "ff262d51a3a955162660bee64fc6346b78482b9f1a45fd95644ad2bea21f44df"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-shuffle-tspositional-s1-4eeddb3b6570",
+   "sweep": "q35test",
+   "predictions_sha256": "d9b25b319905b8582471c51759c9c28ddad067830f67e2a36bea4c91f470eee1"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-shuffle-tssource-s1-692bc925337e",
+   "sweep": "q35test",
+   "predictions_sha256": "c8bf9cca81b2504c9252b3cb4262ee1d6d0abedd11b191707ffc099a65dabf50"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-shuffle_blocks-tspositional-s1-2910f2ce8472",
+   "sweep": "q35test",
+   "predictions_sha256": "9894a47e0727e714d6a3bcb5332797dafeb538786de1352a22a3c16d0ee35418"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-16f-shuffle_blocks-tssource-s1-d037ec4d7265",
+   "sweep": "q35test",
+   "predictions_sha256": "81dc9a07c7435fb0f17246ae171bd7c53db347e25dcb5d6a3f35a8612ed3c216"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-chrono-tsnone-28c3be9c42c8",
+   "sweep": "q35test",
+   "predictions_sha256": "a33391f25dc3d8262c617cf9fcb0178cc7ac1c5fc512ebaf97689f29d9b6ad07"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-chrono-tspositional-6e7c75c93959",
+   "sweep": "q35test",
+   "predictions_sha256": "94fb489579e06542ed98d4af812f57a59f5aa8667dd7933e15d5c32dbb6b7daf"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-reverse-tspositional-867a6314d3bf",
+   "sweep": "q35test",
+   "predictions_sha256": "7d348d5eb530f1ce2ac0179551e620353880df594eb64b54b6f1f71b90fac5f2"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-reverse-tssource-2fe62ba300e7",
+   "sweep": "q35test",
+   "predictions_sha256": "f7f020454fdb77d1b0c9dae15ef12b6995e7769f9b4c3fc51d2257b13da246b7"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-reverse_blocks-tspositional-1e6e5b0ee187",
+   "sweep": "q35test",
+   "predictions_sha256": "b14fc5f2392abbc51d8e77901cd020cdaa7b85cdf5b00e6916b35fdeac64dc1c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-reverse_blocks-tssource-ebfd978f5be0",
+   "sweep": "q35test",
+   "predictions_sha256": "c2482f64c15e34eebbd73d27e45048f504f4a43d9b4643ad71c9735700f22005"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-shuffle-tspositional-s1-79b1a30189a1",
+   "sweep": "q35test",
+   "predictions_sha256": "2d2aee7cc8f6995b7af24b00cb6c31e60b281b141051bd52d5ea0c5efb156e15"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-shuffle-tssource-s1-2b1092514dda",
+   "sweep": "q35test",
+   "predictions_sha256": "e46babda17807b09c3e4c380b033e77fa998850ae8829508be5f0f8a340bf09c"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-shuffle_blocks-tspositional-s1-a35501e0ba96",
+   "sweep": "q35test",
+   "predictions_sha256": "e269ff21e3f52ad24550eba1e5e0ee66fe9109bda982676be843acb2d2987737"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-32f-shuffle_blocks-tssource-s1-6656bc478a2a",
+   "sweep": "q35test",
+   "predictions_sha256": "0765a0945c52147e95b34fbf8d866f7b591139c46dd8691776b2f5f3ddfb31a8"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-chrono-tsnone-c1ef781cc8bd",
+   "sweep": "q35test",
+   "predictions_sha256": "c41025a6f8653e078125f6bb3aba9d851d110b04ac4505debbc0f8cf5f300e09"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-chrono-tspositional-c7e66cc5f188",
+   "sweep": "q35test",
+   "predictions_sha256": "bc51d12aecc0027fae7a795c2e53d942f3e6327307275fc7c86d95e6ba33b380"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-reverse-tspositional-2582c749df66",
+   "sweep": "q35test",
+   "predictions_sha256": "6f2ae068390036669da79148d7f68d4aa188ce5c6cb38ccf298533559d863eee"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-reverse-tssource-3be81cc8bd20",
+   "sweep": "q35test",
+   "predictions_sha256": "8e57c2385a3cdf7fa1fb175b3c4dc207244b393454aab3c835f0859c5facd63f"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-reverse_blocks-tspositional-3ed72360c506",
+   "sweep": "q35test",
+   "predictions_sha256": "29e8327f33dd36a92a56ad751d15ed1f957dbb7006d90185c760363fb5122792"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-reverse_blocks-tssource-bdcd20a2a3ee",
+   "sweep": "q35test",
+   "predictions_sha256": "5328727fff05f25247188415a5c104a0e1e3e7cc84124a4151bd1519d065d829"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-shuffle-tspositional-s1-8a7e29f914ec",
+   "sweep": "q35test",
+   "predictions_sha256": "add3b89b33d7d4855d2eb187a40cc0ec35e2101e9e6f8e34629995865589cfa7"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-shuffle-tssource-s1-690648826b34",
+   "sweep": "q35test",
+   "predictions_sha256": "be92ba5406d77e3dcfc821efe9588b590d143a06e235bfa1a402d57c696eda82"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-shuffle_blocks-tspositional-s1-af856a5c51e1",
+   "sweep": "q35test",
+   "predictions_sha256": "69f1c5563f32c3aacc9644e339e2f15f185723a6c6d8a51bf8a0a53c76b99d4a"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-4f-shuffle_blocks-tssource-s1-7ccf508666df",
+   "sweep": "q35test",
+   "predictions_sha256": "81e415a7eba02ed0020f912b6f726395b78d124f448fd665aa85f6184da253fc"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-chrono-tsnone-c843bd11eb71",
+   "sweep": "q35test",
+   "predictions_sha256": "155076323e593d1d8ad4b09f97f807a1e9d3cfbbbf30e53971f105d51a41cac5"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-chrono-tspositional-9148996349a2",
+   "sweep": "q35test",
+   "predictions_sha256": "5ab1c2d5c95f5c1e94aa3e061747ede4496fa534fdc9ba8f7cc4753ee9014475"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-reverse-tspositional-5497c5d6a262",
+   "sweep": "q35test",
+   "predictions_sha256": "d349fe4ba36ca222842132d1b0725aadbdfe24b3115f5fd9684b474727654b60"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-reverse-tssource-58a0d7052ca9",
+   "sweep": "q35test",
+   "predictions_sha256": "66de301014181a553423a03867cc527ae7ed79d52725f65f91c70997aecac940"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-reverse_blocks-tspositional-0c9b9e865d1f",
+   "sweep": "q35test",
+   "predictions_sha256": "4fa0731fbb3f9a3eb9b8fd7e830e29385067625de99135cd6bcf673a6e9b6d69"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-reverse_blocks-tssource-16dd017a3aa9",
+   "sweep": "q35test",
+   "predictions_sha256": "7788ff3aa4eb60508c01abecc8021ee57c124583893ee506b39d4560ebe4634b"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-shuffle-tspositional-s1-6a6443fea14c",
+   "sweep": "q35test",
+   "predictions_sha256": "eea500c151a4722a97467881b22f5c91e144e8730c29484705c6345804aadfa1"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-shuffle-tssource-s1-d7b3095ff246",
+   "sweep": "q35test",
+   "predictions_sha256": "7d523a1805a5999dfa147459792bbc6ff763016b8b6ea0cd0438abb157538b64"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-shuffle_blocks-tspositional-s1-8aff6aedd4ce",
+   "sweep": "q35test",
+   "predictions_sha256": "73c042e906f0109bbb49bfcd39e355e966a2762c0649f3c66e2dc1880e201fdf"
+  },
+  {
+   "run_id": "q35test-qwen3.5-9b-8f-shuffle_blocks-tssource-s1-5a8b88cb55d5",
+   "sweep": "q35test",
+   "predictions_sha256": "a396816ed348f81389b9c5cb5a5abdfaf6084dd94342f0d1b66de55964d66e0a"
+  }
+ ]
+}

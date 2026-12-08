@@ -1,0 +1,936 @@
+{
+ "promoted_at": "2026-11-19",
+ "basis": "complete confirmatory sweeps p2test (120) + p2tvb (60); 6 cells re-executed with identical responses; raw predictions/manifests stay local (licence)",
+ "runs": [
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-chrono-tsnone-a71b65ff4076",
+   "sweep": "p2test",
+   "predictions_sha256": "3177bd415fd2342ae03c3bf7c15db19b93f07d72d401404c474cf2c683f2de6e"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-chrono-tspositional-85c0351692ef",
+   "sweep": "p2test",
+   "predictions_sha256": "feae89d4a745accc31b033e47db4729ee416ba4e1ec7b5d19b3fc3645dcd509c"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse-tspositional-a1ec6f608b8f",
+   "sweep": "p2test",
+   "predictions_sha256": "15afcef00b00d0699d219f30dc3e2e258aa6cbed82b2d04cccdec36e9e7898e6"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse-tssource-1edba6edde31",
+   "sweep": "p2test",
+   "predictions_sha256": "2fbf7a46e9c32043099aa3a25b4e4d7834f48bb2c6c6d0f673c791e84772e884"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse_blocks-tspositional-ecd2de92ddfc",
+   "sweep": "p2test",
+   "predictions_sha256": "e51fb488607abf17cd8d95e4d2b08eeeecab2bde3f4b58a47ca9c996bf4134c0"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-reverse_blocks-tssource-38f3ecd1f555",
+   "sweep": "p2test",
+   "predictions_sha256": "7b4f7b385fe3d41194c769f78323b3826aaaeb62c23ee6266e0a3b6c83bcac4d"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle-tspositional-s1-f981aef45331",
+   "sweep": "p2test",
+   "predictions_sha256": "99a0c644d4c042b96191e89eb14cc8b4009f4a7a5abfdd0fa85afc19e9c1c7a1"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle-tssource-s1-51e1a67b30dd",
+   "sweep": "p2test",
+   "predictions_sha256": "5b9af94f3d4f1d2a3ca63bc3b4b817be67dc521d6010036b2f6d65d97e03cbbc"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle_blocks-tspositional-s1-6891640198df",
+   "sweep": "p2test",
+   "predictions_sha256": "a14dbf1a6ff4e6e3c520abdbc45ec67de4eaa504e91ce02c506ffd83452b4b1c"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-16f-shuffle_blocks-tssource-s1-9747d1e90d70",
+   "sweep": "p2test",
+   "predictions_sha256": "5eff1cb238281d065845ab37f8b39c44180c12d1e7162d4dff389e333701ca80"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-chrono-tsnone-e76c0b37bf02",
+   "sweep": "p2test",
+   "predictions_sha256": "632012f85aa1dd26e469bd9c335d7ad4264b1bf1c3d6d76a579633aa3667e44a"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-chrono-tspositional-8f85ca11fc7c",
+   "sweep": "p2test",
+   "predictions_sha256": "532f4a625d03427ca214ef8bc9b3c2983174ef7a15dc2347b02163b87b3a62a8"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse-tspositional-56001c65b91f",
+   "sweep": "p2test",
+   "predictions_sha256": "259162b10dc524df6b1b8d059c2748bdddd6d64189724caaa7dfcc7e1ccd7259"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse-tssource-a5632df65f95",
+   "sweep": "p2test",
+   "predictions_sha256": "2579c5a906948e48543a5d2ca99553ce12ca4013570a2853dac05622095076c4"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse_blocks-tspositional-80cbce003ef2",
+   "sweep": "p2test",
+   "predictions_sha256": "5218aa0f3e469ac086e6c1229b1824553bdac561fdff9cb5e150c10d39d2eefe"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-reverse_blocks-tssource-87136f8bf37a",
+   "sweep": "p2test",
+   "predictions_sha256": "59cccea0c799e167a91fe07d31fdd1bf9709680a5f232fbf2de4bdc5d94a93d5"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle-tspositional-s1-a0a929ccca85",
+   "sweep": "p2test",
+   "predictions_sha256": "1f731e452aafc2f4621999ef98f4ab10dbb13cb30f4e7a8ad7b87a9a27276bc1"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle-tssource-s1-00c3b0daa175",
+   "sweep": "p2test",
+   "predictions_sha256": "cbda8459c193028473c7441c559e7c5002ac0d32276ee996aec1ce2e24a12fc5"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle_blocks-tspositional-s1-04be905f388b",
+   "sweep": "p2test",
+   "predictions_sha256": "eefc5f5c5d1b8d2ba336b078656b26b1f6a39cdd33e5fa726e89f9209e77f1c9"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-32f-shuffle_blocks-tssource-s1-a35c1c74db10",
+   "sweep": "p2test",
+   "predictions_sha256": "12a83cc53d2078dcc4a0c0d76fe486baa98834e51f8b0b6c20454c4094d075fa"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-chrono-tsnone-fe83f049838c",
+   "sweep": "p2test",
+   "predictions_sha256": "fb899128be72363027417c5906ba50245095b7f0bea039d42350c31da3cdccef"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-chrono-tspositional-5c9f67b5d93d",
+   "sweep": "p2test",
+   "predictions_sha256": "33de752d8f62e177f6d3dd3a313e9ce9828b90f4a1a4fbf83217043cb1cefd69"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse-tspositional-8bf2b2adef6e",
+   "sweep": "p2test",
+   "predictions_sha256": "6dda029debe5903427e1d1dfeeb3c84d217cc8bfd8726ac3d0dfcb18e7efd07a"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse-tssource-0ebdf4e216c9",
+   "sweep": "p2test",
+   "predictions_sha256": "093530302060ee0a6812b8b3a82eabc64909b26517d692c157ac33ec743b39dc"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse_blocks-tspositional-e2195d4eed60",
+   "sweep": "p2test",
+   "predictions_sha256": "49244127992e9106dda7f0217ec2ea7a4350a381f8f3585d63ccc42c8814b75c"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-reverse_blocks-tssource-5b2c3a29a416",
+   "sweep": "p2test",
+   "predictions_sha256": "aef076f2dd0c8bb0adfdc4c5af9218e285eedce34550806117d7f6351f54ab76"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle-tspositional-s1-c8d59606729e",
+   "sweep": "p2test",
+   "predictions_sha256": "4fbc8c0e93f21db7a7147402c295db785b111c55989c7f95bf9efd86cdef9ecd"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle-tssource-s1-e80a4ef11a1c",
+   "sweep": "p2test",
+   "predictions_sha256": "cb71524be378db383b84be3375d0cd86822e95e66085b268c863cfeccf206c76"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle_blocks-tspositional-s1-6f8005fb0650",
+   "sweep": "p2test",
+   "predictions_sha256": "a5639d63ed56c63beb02429ded0047a94f6cd0ec3424100f530c253551bdb8fe"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-4f-shuffle_blocks-tssource-s1-72e266a6b5ea",
+   "sweep": "p2test",
+   "predictions_sha256": "864ecbfa1c20b05c00f944a2bf06befeb9421e98db2a38a17e494215adb6ae3b"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-chrono-tsnone-a6cb49524486",
+   "sweep": "p2test",
+   "predictions_sha256": "b2461afb574aa33137e666886fca15950a0083464cb45d24b0facafd2c889ff2"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846",
+   "sweep": "p2test",
+   "predictions_sha256": "e234f2aa1109edd09bd3a822e2be33d2fb7a838995af7d552e878c1da95c78d6",
+   "reproduced": {
+    "repro_run_id": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846-repro-20261119T035718",
+    "response_exact_match_rate": 1.0,
+    "n_common": 990
+   }
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse-tspositional-24ffe7e62a8c",
+   "sweep": "p2test",
+   "predictions_sha256": "b9b3d9a46e9c8d19862191d4ded8690d150c1a00031ecbcf19d557313d91b47a"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse-tssource-511aae7f1d34",
+   "sweep": "p2test",
+   "predictions_sha256": "37333982716312ae6b7d839d423395715a7b9c58839563006fad9997c9b4352f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse_blocks-tspositional-982ec2b3a6ad",
+   "sweep": "p2test",
+   "predictions_sha256": "f80203570e6ae6a32b007b9b0c4fd12fcf4b5656b6259fa614d5882bce9a8074"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-reverse_blocks-tssource-507ee93dd786",
+   "sweep": "p2test",
+   "predictions_sha256": "235f26fece98e2e9bc772b5d8b0b3a99db4a0348c653c00e915832cffa6e3505"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle-tspositional-s1-f6dc452b9260",
+   "sweep": "p2test",
+   "predictions_sha256": "5e379ec021577c17948bb7d4ed697498ca299d2d44c465f4a566d7282d5a49f8"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle-tssource-s1-775e76b495e3",
+   "sweep": "p2test",
+   "predictions_sha256": "2470641855f7676c91ab92fbca00849dfc6d371b8457f820a5879d80bef0ba2a"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle_blocks-tspositional-s1-895871f7063f",
+   "sweep": "p2test",
+   "predictions_sha256": "6d169e6d41b802daabd448dc157b21fb2229b1a18f5ee7d48868a0a9eb7d0023"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-2b-instruct-8f-shuffle_blocks-tssource-s1-b810878699c7",
+   "sweep": "p2test",
+   "predictions_sha256": "69717aa8afee813894d2a08fb68023163caf7d1662e6b456f4e63934524ccab4"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-chrono-tsnone-3cb250e5c29f",
+   "sweep": "p2test",
+   "predictions_sha256": "3c0d2d6288497305905284c30bd1fb8c00a3952738a0a998a16873717275f40f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-chrono-tspositional-56b7a185efb2",
+   "sweep": "p2test",
+   "predictions_sha256": "2b59e9479ddad687f521f62f6cbd5ac4d7f60e3c01a55a131e30e7c78be8e3c9"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse-tspositional-06e102ab0505",
+   "sweep": "p2test",
+   "predictions_sha256": "a793a726b3fb941f5944e229b0a41f9b632aafb822160a6e063334ba46b14374"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse-tssource-5cfacaffa610",
+   "sweep": "p2test",
+   "predictions_sha256": "45665c3170e6af67c7ec06d33f90eb2e568b34b81e42d0175a6eb8d650ebc509"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse_blocks-tspositional-42f7139668b0",
+   "sweep": "p2test",
+   "predictions_sha256": "e3fb5e4ab2d058afabfe2ce4c36cb2a7bef9789285f4053b11a034b710d47d2f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-reverse_blocks-tssource-90b1496bb87b",
+   "sweep": "p2test",
+   "predictions_sha256": "dd50c22273f8508e3ee21739c33b1133fa91cbae45ae50742f990bbaed6b08ff"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle-tspositional-s1-6d8cb1b961ba",
+   "sweep": "p2test",
+   "predictions_sha256": "93d0ba8d6873e439be1e94b532710c7c5081b3ea427a5b72a0c633fd6f22aa4b"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle-tssource-s1-449d38da4234",
+   "sweep": "p2test",
+   "predictions_sha256": "ac82f63661768d2dbb9f568ef77e10797ac081f7c283ebff07b1a5acea82f7be"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tspositional-s1-036f057bb01a",
+   "sweep": "p2test",
+   "predictions_sha256": "3afc630beea8c9f95fb0843f3810d55addd4eb1054d3ecfcf2d333348728098f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tssource-s1-f3d3e5175bc5",
+   "sweep": "p2test",
+   "predictions_sha256": "bb33263a82685fe9b0942eae3d5d8e65e77a17299511661b70081f1747221712",
+   "reproduced": {
+    "repro_run_id": "p2test-qwen3-vl-4b-instruct-16f-shuffle_blocks-tssource-s1-f3d3e5175bc5-repro-20261119T040016",
+    "response_exact_match_rate": 1.0,
+    "n_common": 990
+   }
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-chrono-tsnone-34bf7b04e1af",
+   "sweep": "p2test",
+   "predictions_sha256": "2824cb60515a5f70f8eb715360c21bc2b7698258941e28fe43daf884e2b0b1ed"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-chrono-tspositional-aeb1a2bb7830",
+   "sweep": "p2test",
+   "predictions_sha256": "f8846f5f93c206603b623ca8f7da5c51592a78e7b21202a5e066818a1870f54f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse-tspositional-c4d84fdc524b",
+   "sweep": "p2test",
+   "predictions_sha256": "b10895b4dc6ab8a36e4ff53692808c0e51cd7903a0e4ede816c645075981ffff"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse-tssource-d22da6463188",
+   "sweep": "p2test",
+   "predictions_sha256": "70cdba00c45f4f5b5b9dabf6173b5fd8b00461253da66c0c51fcb84d5c96d184"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse_blocks-tspositional-539c006a0c39",
+   "sweep": "p2test",
+   "predictions_sha256": "4cf98335b7fb0a1b56c7e3da9ce6cebac82595a0d67c8cc9b5e914d19c9d72f8"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-reverse_blocks-tssource-b76a439f664c",
+   "sweep": "p2test",
+   "predictions_sha256": "0a0b557ddfb4ef74301ad5260ce986e21d9ddbd5fecfe52fa52284c93745c8f8"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle-tspositional-s1-b2005d2043fe",
+   "sweep": "p2test",
+   "predictions_sha256": "07448eca55cf5098d8281a3326eccf0454741cbb6055365d2d42d107cc73165b"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle-tssource-s1-1f05e18493d4",
+   "sweep": "p2test",
+   "predictions_sha256": "3645cded17a7cbb7155fe67a4f2d35a9d3bd6d29846ccf8453afb5e4ed397bb2"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle_blocks-tspositional-s1-fdeb3060f048",
+   "sweep": "p2test",
+   "predictions_sha256": "af7f8d8fa2e8fae1e130dd53a6b24e65458ab91193f6a27450815724623ad009"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-32f-shuffle_blocks-tssource-s1-86773fe3042d",
+   "sweep": "p2test",
+   "predictions_sha256": "86d5b6814628f3c4b712bb86593054fadd2a544d0d60f934fcd47ce99c71a2fd"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-chrono-tsnone-d52663b61777",
+   "sweep": "p2test",
+   "predictions_sha256": "6879ae99808c8492f94bbc5c78c58323c85a2d8abb2fbf07e0e9f7adef5be303"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-chrono-tspositional-e8f55f3e7403",
+   "sweep": "p2test",
+   "predictions_sha256": "0b1cdc75ecf438dfb9b63d4c100bfef9c9579d2c4cc1d720dabc28a5f9dec569"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse-tspositional-943832ba880c",
+   "sweep": "p2test",
+   "predictions_sha256": "2df9bcea4cdc31418ab983f315cd26a7e4975381a0ebcd0cea8c81dcc85d4ddb"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse-tssource-dd02a0150ac6",
+   "sweep": "p2test",
+   "predictions_sha256": "5e32a28fa35be7e3dad9bf5dd1bcc1fdf81ec4f5266f42b27d3e5993e404b824"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse_blocks-tspositional-8392a1d21081",
+   "sweep": "p2test",
+   "predictions_sha256": "b54a9533cd19880b92fb49bcb188906ed2c1805f4009524cc903f20f06d41438"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-reverse_blocks-tssource-5c72f6049539",
+   "sweep": "p2test",
+   "predictions_sha256": "488b08d00ff0a44ba41c710d6a82f1362d58b68ab0bdbfe4d1e49ced4ca9cfb5"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle-tspositional-s1-d859026910c2",
+   "sweep": "p2test",
+   "predictions_sha256": "0029dbedb2b178140e7bc1c648a26413ad774bffbfbedb98618e4c3bc3334792"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle-tssource-s1-819a2be873b7",
+   "sweep": "p2test",
+   "predictions_sha256": "3ad28f94d0dbf6508b2829f6f48dfb0d773d2648bd2b151c62868da2e471b12f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle_blocks-tspositional-s1-e4e4f36d1ee2",
+   "sweep": "p2test",
+   "predictions_sha256": "09617313babf0a14f2ee3f1adaa65de2b8c85db4c516fb48c4b58de4bc35972b"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-4f-shuffle_blocks-tssource-s1-b8728147ce51",
+   "sweep": "p2test",
+   "predictions_sha256": "ee00f37761d7a229d5aa57a4ffce8a2f6195755e4a59c785faac0dbded2463d7"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-chrono-tsnone-32e0d0cb1f5c",
+   "sweep": "p2test",
+   "predictions_sha256": "4f87eb73799a8aa299a112b1eff1353d228c77147391bead4eaf1199f8e0c9a8"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-chrono-tspositional-91d6b38ef808",
+   "sweep": "p2test",
+   "predictions_sha256": "b6b618e98de872d6298b54a47e641f93b619ff2d1745b2f2504fdc2e15f9530c"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse-tspositional-8f40077cce32",
+   "sweep": "p2test",
+   "predictions_sha256": "0a3d60514c1fdc37a21689a0f25ba662700c6d5cb11b294e83b271775b753384"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse-tssource-057702ede19c",
+   "sweep": "p2test",
+   "predictions_sha256": "b1a0256f93e176ff323ffcd1ccb35cb341462ba7a3efb34e68ae7c3d1b7e8218"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse_blocks-tspositional-f702e151ad5c",
+   "sweep": "p2test",
+   "predictions_sha256": "1a3f676c4dd534eb950e378b0fd7e59b49f116a727c696036651daa33d9295b3"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-24814b878985",
+   "sweep": "p2test",
+   "predictions_sha256": "ea31d9323af5684fecb53e49a9c7ccf5e1db5b9f0fe5ba568b132fb2b3298f44"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle-tspositional-s1-7688469fe3df",
+   "sweep": "p2test",
+   "predictions_sha256": "dd342f43c5239a982772c9c64a42ed5fbe62b232451024432161540f29643b11"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle-tssource-s1-53f700bf07fb",
+   "sweep": "p2test",
+   "predictions_sha256": "f41fdbd932374646563e8a27c652bc5bc0692f313e4b9db8b7630fae0a6b41f0"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle_blocks-tspositional-s1-cb67cdc102fe",
+   "sweep": "p2test",
+   "predictions_sha256": "c5ada97df9f95a2f9323fb45c1e59300d1990167fc6083945dea255f2e6f9133"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-4b-instruct-8f-shuffle_blocks-tssource-s1-e0d820fc0634",
+   "sweep": "p2test",
+   "predictions_sha256": "1c1469388a33ac3612e4360672cbee3bcddb5db3e84d9f4565dda9530e4ca1a3"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-chrono-tsnone-9c43f3db2ff1",
+   "sweep": "p2test",
+   "predictions_sha256": "4002ecfa16eb44d25e2d311b672e7f1040a2fd8ab949189a5b7741f67e9395ba"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-chrono-tspositional-5b49fc7114e5",
+   "sweep": "p2test",
+   "predictions_sha256": "8916ded451fbdde4c91c95b571dc28942066ac27dd70f76ed26e403e01b91164"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse-tspositional-c1a41ba14b03",
+   "sweep": "p2test",
+   "predictions_sha256": "d078b591cff212b6422f2269cf3f70970d1c22f06f9109b100e5146b68cfbd33"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse-tssource-756d30f82175",
+   "sweep": "p2test",
+   "predictions_sha256": "67319a9da5a5f7d32bceb09ac6e3ac8e199342acc1007f81014c3da2444430b9"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse_blocks-tspositional-bb32e12271e0",
+   "sweep": "p2test",
+   "predictions_sha256": "15c8fd9a367f822569bcf0701cf83479e97696cabc3cfbe1bd36fe1917d1b12b"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-reverse_blocks-tssource-95c50a9d356d",
+   "sweep": "p2test",
+   "predictions_sha256": "2086d967ca87900bb8d71c23bbf6b403a2f39f00a967bf327f1d32dfe2e46bdc"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle-tspositional-s1-1114809cb331",
+   "sweep": "p2test",
+   "predictions_sha256": "7ee2301d5d823ebed2ea00f94b74040b1d8ad1e471127cdd81c35cda34ac0907"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle-tssource-s1-e702bc32f2ce",
+   "sweep": "p2test",
+   "predictions_sha256": "5e947b734b9bbb3adab74ee99e996b33f5cc2447e2d5199c409191c5182822c4"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle_blocks-tspositional-s1-559100bffe05",
+   "sweep": "p2test",
+   "predictions_sha256": "0077e324e75846f70922cfae61a3205f98af3189adaed50be148a40f322388c5"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-16f-shuffle_blocks-tssource-s1-6b7c7ca0b501",
+   "sweep": "p2test",
+   "predictions_sha256": "0f6405ce63988aa2a43dec8c2f0de276f9ff309015642c18989a188d7afe76fb"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-chrono-tsnone-1f9136c72ab9",
+   "sweep": "p2test",
+   "predictions_sha256": "bccab19706e08ec981bc9f739aa687cb90271d57bd12ca16168a277f5d6ef75d"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-chrono-tspositional-5d2e034f5575",
+   "sweep": "p2test",
+   "predictions_sha256": "fe174d9c7a14d15c38f0c9611dee3d1b6019ba2494eea452be914adb866b8c34"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb",
+   "sweep": "p2test",
+   "predictions_sha256": "ba782908d6bf3645b6adf3eb8e032c350f767cc67233c86d80bb6cb3dde6d004",
+   "reproduced": {
+    "repro_run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse-tspositional-bc3cf0dea5fb-repro-20261119T040605",
+    "response_exact_match_rate": 1.0,
+    "n_common": 990
+   }
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse-tssource-e5ac8772c773",
+   "sweep": "p2test",
+   "predictions_sha256": "7b54b89e46e8e1aadebafc250782c26b282b24304d9dfe9d26cac441db091567"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse_blocks-tspositional-4f500f267be4",
+   "sweep": "p2test",
+   "predictions_sha256": "0392e14f8a17c0acdd158a1a7cff08b2620fc68a66fac8894af48f2dd13117b4"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-reverse_blocks-tssource-b88ce4baf3a4",
+   "sweep": "p2test",
+   "predictions_sha256": "97e21580c801918fd2b97f0dc344473b56097a2fce9a341502c959873b4216ae"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle-tspositional-s1-8b905eada661",
+   "sweep": "p2test",
+   "predictions_sha256": "95e1ecc697d34f9a7fff772d1feb312a4be60bf9e197ffc8bfbb3e0055e96650"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle-tssource-s1-467d77783ccc",
+   "sweep": "p2test",
+   "predictions_sha256": "c84b37730ebd3ae84803cc1bdebf5b0059a162f838ca99f2ca9f24a12032e56d"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle_blocks-tspositional-s1-71065ba598ac",
+   "sweep": "p2test",
+   "predictions_sha256": "cf9f93fba1230a2f27e6cc913d7238eba8b1569d1dac75ecaa26e6da54dd1626"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-20fb8736bc66",
+   "sweep": "p2test",
+   "predictions_sha256": "96698dded666b866e6ce8f0fc3ad43f14cd143ac60eb52b146d6885f3c40b080"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-chrono-tsnone-2c8ba30e69c8",
+   "sweep": "p2test",
+   "predictions_sha256": "2152512db1b7863c79998c3759ab545cd4ac05fe3efe62b191b1458de2203224"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-chrono-tspositional-129e909bb3c5",
+   "sweep": "p2test",
+   "predictions_sha256": "d4535b9ea6242a4312c32e4f994e6f9de6c3b1077dff01e3c87671fb943d394f"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse-tspositional-3e25149232a4",
+   "sweep": "p2test",
+   "predictions_sha256": "ce5921a69191be2c59d08863432b9f20627742318a38655df86f63327780f606"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse-tssource-93fb988a7795",
+   "sweep": "p2test",
+   "predictions_sha256": "8a1f471010ca9db3a7615ab74ee7c41c8ba3375780289a111b9bbc8b4d44432d"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse_blocks-tspositional-ecea2b36e163",
+   "sweep": "p2test",
+   "predictions_sha256": "836544f82df88b6b05545139de21c1e46c7de25d60cb323a767d0b7d78cae4c6"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-reverse_blocks-tssource-0c1000aebe86",
+   "sweep": "p2test",
+   "predictions_sha256": "f3448d03fa590dffbfa729c23bf4d9a8da200053649fbd1ced9f92d2216f059c"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle-tspositional-s1-6e741a322259",
+   "sweep": "p2test",
+   "predictions_sha256": "bf5720459fd9c4eba14cf32321740b97bfb516f28756c65456b4a70aa9cdd104"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle-tssource-s1-96907b2b08cc",
+   "sweep": "p2test",
+   "predictions_sha256": "6b07cc147b635942b69bbe677578e39548d8b798d83c5e5410c79959f33ccb03"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle_blocks-tspositional-s1-7044ed5dbc71",
+   "sweep": "p2test",
+   "predictions_sha256": "d807410ba753a4dd94fc265923ee00d88c6711830e2edfd48bb4ebf309a5debe"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-4f-shuffle_blocks-tssource-s1-d04bee2e6d7b",
+   "sweep": "p2test",
+   "predictions_sha256": "b7c78d1a54f40766e962c24830771abea24849276072a174ee41c043d8c663ac"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-chrono-tsnone-4e5d6e66fd88",
+   "sweep": "p2test",
+   "predictions_sha256": "976439b32f60f8419d1f5b345317116e0350ebe659361ff6e1ca71eb51ed7cd8"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-chrono-tspositional-5792ef0cb2e7",
+   "sweep": "p2test",
+   "predictions_sha256": "fa932614ecd4e4ac509ef281fdb3527920b3eda26dc41b391045d59c0b0005aa"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse-tspositional-6bdd1a7cae59",
+   "sweep": "p2test",
+   "predictions_sha256": "878b383cd88f83acba75075aa7beb36073d44eb9fc0f53fb3e40e3f8c312bf45"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse-tssource-80b10e5d117d",
+   "sweep": "p2test",
+   "predictions_sha256": "963c8180ec2095669f8227aae0dc2b367d955e55e0eebc30f2eb233409e2906e"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse_blocks-tspositional-dccc5c2b55a6",
+   "sweep": "p2test",
+   "predictions_sha256": "1ce7c2c655c2ecfb7da94e54fdc579f94a2d521f93531b8062312ff649f84f5b"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-reverse_blocks-tssource-46733cacb92e",
+   "sweep": "p2test",
+   "predictions_sha256": "aef202cb9c28e5d58c1c97d4883d584f2ab2ad480c3fe25e2cbf240f98fbc547"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle-tspositional-s1-fcd3964a84e0",
+   "sweep": "p2test",
+   "predictions_sha256": "91384af007664c8822944f058b05a373f4fd6d2e3810eedd4647d9c73494fb93"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle-tssource-s1-9b5e482567d3",
+   "sweep": "p2test",
+   "predictions_sha256": "f10af6b0adbc0a639f0c10cef12413ed43fee8b5cf941269fb0bc1223a2e1536"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle_blocks-tspositional-s1-6c4738c3f904",
+   "sweep": "p2test",
+   "predictions_sha256": "2ca84593ec73ae0159d09fa8a390a57445efc983c3f90e99258d86373fa6520d"
+  },
+  {
+   "run_id": "p2test-qwen3-vl-8b-instruct-8f-shuffle_blocks-tssource-s1-f706bb7f42ea",
+   "sweep": "p2test",
+   "predictions_sha256": "20b128bafad442662c1731bf313839682ed515862a9853e5de67f717f1f4035f"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tsnone-b478529496cf",
+   "sweep": "p2tvb",
+   "predictions_sha256": "2239d524e9c912c910a4da536053599568ac9e5ae569ce0ad3d34da5dabf5e60"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1",
+   "sweep": "p2tvb",
+   "predictions_sha256": "2bfb7af7caa25050a78340a39a31fac27bce7e38042b9ef0745627d52663454e",
+   "reproduced": {
+    "repro_run_id": "p2tvb-qwen3-vl-2b-instruct-32f-chrono-tspositional-ba222d4319e1-repro-20261119T041949",
+    "response_exact_match_rate": 1.0,
+    "n_common": 1550
+   }
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-reverse-tspositional-80541446ce17",
+   "sweep": "p2tvb",
+   "predictions_sha256": "ef9cfd62b61511123551280025bd3f6136add21ad1759f335bde522ea7c8715c"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-reverse-tssource-9d36e1f6b6ba",
+   "sweep": "p2tvb",
+   "predictions_sha256": "f5ffb9f50e924c3c13747e6951e0cef8d90366a2536432a24dad62b267cf4c85"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-reverse_blocks-tspositional-e0eddeb713a1",
+   "sweep": "p2tvb",
+   "predictions_sha256": "04071e15d59790a8ff592ef2de9daa4f2f23d96375843f98e5dc126db9ba7d00"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-reverse_blocks-tssource-2363787bf72a",
+   "sweep": "p2tvb",
+   "predictions_sha256": "112a4d5394110ccebed3161c4918971e1f8b51fb6e85d476214c7f888040823b"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-shuffle-tspositional-s1-54686b948d16",
+   "sweep": "p2tvb",
+   "predictions_sha256": "654bff50310a84e1d19b25492f2034e874a8724254fce051e9a5c100a845d678"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-shuffle-tssource-s1-c4feab33ed0d",
+   "sweep": "p2tvb",
+   "predictions_sha256": "4012b4185762edf5169a105214286b3bf427bcc68e4e58d64c7abfedf9b2fb18"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-shuffle_blocks-tspositional-s1-8f14062e66fa",
+   "sweep": "p2tvb",
+   "predictions_sha256": "c1a4ef0d30c8ec5f91748b033e5589ec12412cc50154d286c20435319ff280ce"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-32f-shuffle_blocks-tssource-s1-812a841a62ac",
+   "sweep": "p2tvb",
+   "predictions_sha256": "9a6ce32017d7958cf9fdff29a3c0775b6a7a80041b810c169d2950e50f9d3af1"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-chrono-tsnone-0f80f18d6231",
+   "sweep": "p2tvb",
+   "predictions_sha256": "d3b1996f98af50591806225604642b9a9b674f032d8d5dc2db4e5b3e3df13c1d"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-chrono-tspositional-705fe7475b05",
+   "sweep": "p2tvb",
+   "predictions_sha256": "119d340fda6c3fc3ea48187cfea8ab736cd78f190c76c789c34c775bfa21df36"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-reverse-tspositional-f989ebb95395",
+   "sweep": "p2tvb",
+   "predictions_sha256": "e895b8f6fe6ef3c0195bfd7bc6f4061833b56208f4d63695c0f4699e55080d59"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-reverse-tssource-a83a067c7318",
+   "sweep": "p2tvb",
+   "predictions_sha256": "26204f687e2716c3e7c9e73ebe2ea7491ade4a74035732dd6f93903467fd3107"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-reverse_blocks-tspositional-a9bd5b2947c6",
+   "sweep": "p2tvb",
+   "predictions_sha256": "368a4270a4d038c1813fbf2d9a2a4785d2533aa27818f3b68adf5c33fe3d8051"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-reverse_blocks-tssource-585ff9aa3156",
+   "sweep": "p2tvb",
+   "predictions_sha256": "0dfd14b229f4fe127cf54323e290ae3f86fdd985067f28eb6af45b9b29c774b2"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-shuffle-tspositional-s1-da956c32449b",
+   "sweep": "p2tvb",
+   "predictions_sha256": "0115b45fb5a06e974a2950c8e3246f59fb1e0b70407d06345c7a01ca4d455a59"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-shuffle-tssource-s1-d7bc4bea212e",
+   "sweep": "p2tvb",
+   "predictions_sha256": "e77462fbcce8e7e25c10c0ce6772203f4130f69f84fa4bdc91dd4ac3de18ec97"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-shuffle_blocks-tspositional-s1-d3312a8315d6",
+   "sweep": "p2tvb",
+   "predictions_sha256": "0efca0cf9d6987943f270b0bf02a33bc54f095c99d7650ed4abd148f31a7e456"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-2b-instruct-8f-shuffle_blocks-tssource-s1-d7910145789c",
+   "sweep": "p2tvb",
+   "predictions_sha256": "a8d7c2e63e28064ae827d1f3257a057777f822b2600c040d556084c8ff612a6e"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-chrono-tsnone-11f950f8e2ea",
+   "sweep": "p2tvb",
+   "predictions_sha256": "bad47e731f62723522817e3d272f9fdf1c3fbae20cda1e97e328c9f7706d2887"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-chrono-tspositional-60ad3d609742",
+   "sweep": "p2tvb",
+   "predictions_sha256": "05ab6352ed9de5d48eaad064c8cb46bebeb4809c77599a75825d1d93bf22795d"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-reverse-tspositional-de9b08917261",
+   "sweep": "p2tvb",
+   "predictions_sha256": "66231e29a0314993c6e4101dbc775e51c8f6e28354f0828d7046c4243c1b7a18"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-reverse-tssource-1613d0f7c254",
+   "sweep": "p2tvb",
+   "predictions_sha256": "eee4a8b20f1ffb2201ca1b261d4fe36a806a73e37eba0d6b79b0cc921194bf38"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-reverse_blocks-tspositional-f384c2922559",
+   "sweep": "p2tvb",
+   "predictions_sha256": "883901199ee9fa57493ab4869ee56f2274b21647b51f15a2f4f14436dc6373b4"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-reverse_blocks-tssource-9292a9e0a850",
+   "sweep": "p2tvb",
+   "predictions_sha256": "fe39ce3d96a7d6e4a517a157f253e34b4792c69940e18c9ef0087c8a62323785"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-shuffle-tspositional-s1-de2489fba384",
+   "sweep": "p2tvb",
+   "predictions_sha256": "0dd07d42eaa3c190bf52cae6a6468843515d59880425438e56ce8afbfcb7abbc"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-shuffle-tssource-s1-f79381b4702f",
+   "sweep": "p2tvb",
+   "predictions_sha256": "81ffbb5e6747f22f22527a7d93b081134996322aa601da23bf6bde0eeec5463b"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-shuffle_blocks-tspositional-s1-28592b8c1cdf",
+   "sweep": "p2tvb",
+   "predictions_sha256": "3d9656db98884694b22fd7e3bd8ae13ce255c79bce416608b9dac0faa098aec6"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-32f-shuffle_blocks-tssource-s1-421a8e8aebec",
+   "sweep": "p2tvb",
+   "predictions_sha256": "7cb9ba169da8caf506cb285d5a0208788f2603bdf662b6165e94afc301c4c0dc"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-chrono-tsnone-c36a2bbe9ab6",
+   "sweep": "p2tvb",
+   "predictions_sha256": "d6131fde5f33798f51c523c4710f4f0403dbc80b9b08255433f5fee9cffeb0ef"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-chrono-tspositional-540a09204ddb",
+   "sweep": "p2tvb",
+   "predictions_sha256": "a7b2d7145498d11167ed78b204fdc216414b865e9bcb070fd5ac12216ae9d923"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-reverse-tspositional-0ec378d98c76",
+   "sweep": "p2tvb",
+   "predictions_sha256": "5fb21702abec2e9dd4b721267fcc70d3b5e294a57a7f067a15e9b57f969b562e"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-reverse-tssource-99183709ff3a",
+   "sweep": "p2tvb",
+   "predictions_sha256": "7d0ab83e277d087803afefd663301925ec6f3399b1cea6475233fe117e064d5c"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tspositional-306dc62def13",
+   "sweep": "p2tvb",
+   "predictions_sha256": "e70f8d3461e97b8c7031423637d3ea8a3eff241241933fa97e218eb194e1b81e"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7",
+   "sweep": "p2tvb",
+   "predictions_sha256": "35b305d8101075f511ca27e10d5650ecb615dd6ad99070a1faab014075cbb98a",
+   "reproduced": {
+    "repro_run_id": "p2tvb-qwen3-vl-4b-instruct-8f-reverse_blocks-tssource-f992e4e8b7a7-repro-20261119T045022",
+    "response_exact_match_rate": 1.0,
+    "n_common": 1550
+   }
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-shuffle-tspositional-s1-0d2f99bda138",
+   "sweep": "p2tvb",
+   "predictions_sha256": "3246f0de10f1c216ccefe07acf65d20200a7f545ed331f8690ef59d313a7c86f"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-shuffle-tssource-s1-68b395757404",
+   "sweep": "p2tvb",
+   "predictions_sha256": "1030494410dd263c42b2af52f50255fc42bfce45bbdd9c70179dfc00f6d5d881"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-shuffle_blocks-tspositional-s1-99cdf5d436fc",
+   "sweep": "p2tvb",
+   "predictions_sha256": "5cf974c93dc7cb4de5fed2f571fa1541145e451d013459821edfe0f9ec7d6fbf"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-4b-instruct-8f-shuffle_blocks-tssource-s1-0cba1dfbb8c6",
+   "sweep": "p2tvb",
+   "predictions_sha256": "0b4b3553a684856afeb52019dbb2778dd823305bb83dc3a5b057931818c6ddac"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-chrono-tsnone-d4d0cae3db94",
+   "sweep": "p2tvb",
+   "predictions_sha256": "8cfac27bc39a55525745b7d0f1c48ec0d8c542b3778e0b787a6225f06b480163"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-chrono-tspositional-6fbb4c2220a0",
+   "sweep": "p2tvb",
+   "predictions_sha256": "37e0a3b563dc05a3cb71202cf93088800052382b7433d6e3ac5818dbfef1572e"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-reverse-tspositional-62533c8fc54b",
+   "sweep": "p2tvb",
+   "predictions_sha256": "51d419bf581313d92f9e58323fc0c2d5e0bc6a3ae0a62fa38aa296efa169c6c2"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-reverse-tssource-826920381c81",
+   "sweep": "p2tvb",
+   "predictions_sha256": "ee96d7fe0c0863548f3725b94dcecf2bb5484c79782e41798967666db9f9b08e"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-reverse_blocks-tspositional-51d933934fe6",
+   "sweep": "p2tvb",
+   "predictions_sha256": "ad030e473a118329f9bdbcdecad8fc2355164e519f1e357aaed71bb92e8a1dcc"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-reverse_blocks-tssource-974d32d7d911",
+   "sweep": "p2tvb",
+   "predictions_sha256": "6e3e98d7885685279be4ab35688569e1641786f2eb0cacfd51094320fe3d88c0"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle-tspositional-s1-66810fc74a2c",
+   "sweep": "p2tvb",
+   "predictions_sha256": "6f584655f0d3a18beaf3d9953cf1cf4fb39300c9e13e2df088f7fa303c7437c2"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle-tssource-s1-8d9d14a98466",
+   "sweep": "p2tvb",
+   "predictions_sha256": "94879f2969bfc7a3e0c9fa809d956d1ddfeb5e52d8c255ec88cff8f29322f9eb"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tspositional-s1-cd1d369182df",
+   "sweep": "p2tvb",
+   "predictions_sha256": "3cc8c5c9094b94c06b90a2f1192cfe155844a409e87bcd0b56c168476df6b7c6"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e",
+   "sweep": "p2tvb",
+   "predictions_sha256": "92d2c352db7aee6610f710d1327e66ea49bb2df3e541b3c8ef57d8872ad4f88b",
+   "reproduced": {
+    "repro_run_id": "p2tvb-qwen3-vl-8b-instruct-32f-shuffle_blocks-tssource-s1-79a6314c8e8e-repro-20261119T051700",
+    "response_exact_match_rate": 1.0,
+    "n_common": 1550
+   }
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-chrono-tsnone-256283e2c197",
+   "sweep": "p2tvb",
+   "predictions_sha256": "fa38284d0a9523859d81d3cd5868bfd65772f0a02dc9950c19f7e7b3bf2dce71"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-chrono-tspositional-1022b2755df9",
+   "sweep": "p2tvb",
+   "predictions_sha256": "59b2379dea205c4d4f6ab315f84fdc0aa3d1385b6732f9c158acf32b99ec5519"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-reverse-tspositional-384c2a998fad",
+   "sweep": "p2tvb",
+   "predictions_sha256": "d292b99450899ea500319b408ad5080f99d070904f55e764771b806a8dfe0f01"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-reverse-tssource-99480140389c",
+   "sweep": "p2tvb",
+   "predictions_sha256": "b6fabe5b0e1eb3e5396b26fa8de158feea6ef0bdc5eddd44d947f8cbe4f63ac7"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-reverse_blocks-tspositional-b869b9508d86",
+   "sweep": "p2tvb",
+   "predictions_sha256": "8722faec311575a4201c463c0e2f4fd85fd393c3a2f999b7c02b353c775cff29"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-reverse_blocks-tssource-83554edfd3b8",
+   "sweep": "p2tvb",
+   "predictions_sha256": "e8ef4c6963f554ea6beb69abe5cfe62508c5034ca0d93004c968db35cc02c3a7"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-shuffle-tspositional-s1-d6d87070ec06",
+   "sweep": "p2tvb",
+   "predictions_sha256": "13dba8f01e25ce1276451856eae5081a6ab57973513647262642437980edd5d4"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-shuffle-tssource-s1-28125582e1eb",
+   "sweep": "p2tvb",
+   "predictions_sha256": "4b3a000bf93096012eb7fda388ec035ee10f998ce93190c3851f6fa348462370"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-shuffle_blocks-tspositional-s1-6d764b4ed00e",
+   "sweep": "p2tvb",
+   "predictions_sha256": "8348dacb8d322af26778790c5584c5c149d3565e201323a3a3f185affe822abf"
+  },
+  {
+   "run_id": "p2tvb-qwen3-vl-8b-instruct-8f-shuffle_blocks-tssource-s1-955d45bc1f82",
+   "sweep": "p2tvb",
+   "predictions_sha256": "6a562c0e20489c06fc71f6ca3854932fec97269bc29975300afe3f99b92c16a5"
+  }
+ ]
+}

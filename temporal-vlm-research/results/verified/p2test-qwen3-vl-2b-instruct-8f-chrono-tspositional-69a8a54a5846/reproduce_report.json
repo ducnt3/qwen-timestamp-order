@@ -1,0 +1,10 @@
+{
+  "run_a": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846",
+  "run_b": "p2test-qwen3-vl-2b-instruct-8f-chrono-tspositional-69a8a54a5846-repro-20261119T035718",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.6686868686868687,
+  "accuracy_b": 0.6686868686868687
+}

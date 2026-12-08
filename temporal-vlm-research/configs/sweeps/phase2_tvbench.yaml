@@ -1,0 +1,22 @@
+# External validation on TVBench (5 tasks; action_count is the order-invariant control). All 1,550 questions.
+# Run ONLY after research/preregistration.md is committed.
+sweep_name: p2tvb
+model_config_paths:
+  - configs/models/qwen3_vl_4b_instruct.yaml
+  - configs/models/qwen3_vl_2b_instruct.yaml
+  - configs/models/qwen3_vl_8b_instruct.yaml
+dataset_config_path: configs/datasets/tvbench.yaml
+frame_budgets: [8, 32]
+conditions:
+  - {perturbation: none, timestamp_mode: positional}     # reference
+  - {perturbation: none, timestamp_mode: none}
+  - {perturbation: reverse, timestamp_mode: positional}  # C1
+  - {perturbation: reverse, timestamp_mode: source}
+  - {perturbation: reverse_blocks, timestamp_mode: positional}
+  - {perturbation: reverse_blocks, timestamp_mode: source}  # C3
+  - {perturbation: shuffle, timestamp_mode: positional, seed: 1}
+  - {perturbation: shuffle, timestamp_mode: source, seed: 1}
+  - {perturbation: shuffle_blocks, timestamp_mode: positional, seed: 1}  # C2
+  - {perturbation: shuffle_blocks, timestamp_mode: source, seed: 1}      # C2, C4
+selection: {split: all, max_samples: null, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 32, do_sample: false}

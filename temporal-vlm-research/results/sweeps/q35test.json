@@ -1,0 +1,1166 @@
+{
+  "sweep_name": "q35test",
+  "config": {
+    "sweep_name": "q35test",
+    "paper": "paper1",
+    "model_config_paths": [
+      "configs/models/qwen3_5_4b.yaml",
+      "configs/models/qwen3_5_2b.yaml",
+      "configs/models/qwen3_5_9b.yaml"
+    ],
+    "dataset_config_path": "configs/datasets/tempcompass.yaml",
+    "frame_budgets": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "conditions": [
+      {
+        "perturbation": "none",
+        "timestamp_mode": "positional",
+        "seed": 42
+      },
+      {
+        "perturbation": "none",
+        "timestamp_mode": "none",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse",
+        "timestamp_mode": "positional",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse",
+        "timestamp_mode": "source",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse_blocks",
+        "timestamp_mode": "positional",
+        "seed": 42
+      },
+      {
+        "perturbation": "reverse_blocks",
+        "timestamp_mode": "source",
+        "seed": 42
+      },
+      {
+        "perturbation": "shuffle",
+        "timestamp_mode": "positional",
+        "seed": 1
+      },
+      {
+        "perturbation": "shuffle",
+        "timestamp_mode": "source",
+        "seed": 1
+      },
+      {
+        "perturbation": "shuffle_blocks",
+        "timestamp_mode": "positional",
+        "seed": 1
+      },
+      {
+        "perturbation": "shuffle_blocks",
+        "timestamp_mode": "source",
+        "seed": 1
+      }
+    ],
+    "selection": {
+      "split": "test",
+      "max_samples": null,
+      "stratify_by": "dim",
+      "seed": 42
+    },
+    "decoding": {
+      "temperature": 0.0,
+      "max_new_tokens": 32,
+      "do_sample": false
+    },
+    "prompt_template_version": "v1",
+    "mlflow_experiment": "temporal-vlm-phase2"
+  },
+  "runs": [
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-chrono-tspositional-c9f094c97cef",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-chrono-tsnone-484b311509a8",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-reverse-tspositional-3e9c9a1e800d",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-reverse-tssource-bcb4204299e8",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-reverse_blocks-tspositional-2451e14195d8",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-reverse_blocks-tssource-74589d68791f",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-shuffle-tspositional-s1-b79bb3ebeea5",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-shuffle-tssource-s1-3a8e6ac6483e",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-shuffle_blocks-tspositional-s1-42eaaf2d1bc1",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-4f-shuffle_blocks-tssource-s1-a25998353baa",
+      "model": "qwen3.5-4b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-chrono-tspositional-73a019b758db",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-chrono-tsnone-d9debf88a0fb",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-reverse-tspositional-9016b188c6c4",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-reverse-tssource-a7e770a2cf3e",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-reverse_blocks-tspositional-80f04f8e0c4b",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-reverse_blocks-tssource-7166f4d530e8",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-shuffle-tspositional-s1-033ce6591861",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-shuffle-tssource-s1-ebf20e940118",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-shuffle_blocks-tspositional-s1-29ad3285e509",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-8f-shuffle_blocks-tssource-s1-68444e76110b",
+      "model": "qwen3.5-4b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-chrono-tspositional-dd85a8a10c48",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-chrono-tsnone-1516c982d1fe",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-reverse-tspositional-50d98aaebf5f",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-reverse-tssource-548c3a3a374a",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-reverse_blocks-tspositional-cd91cbce9f70",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-reverse_blocks-tssource-7bb3f3b21cf5",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-shuffle-tspositional-s1-bc7009e03607",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-shuffle-tssource-s1-cfc75cf9c5b5",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-shuffle_blocks-tspositional-s1-e4b4646d29fb",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-16f-shuffle_blocks-tssource-s1-1349849420cd",
+      "model": "qwen3.5-4b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-chrono-tspositional-0ba2abf264c7",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-chrono-tsnone-16223dec17c7",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-reverse-tspositional-3ae03497bb18",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-reverse-tssource-3640e408890e",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-reverse_blocks-tspositional-e201c994c779",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-reverse_blocks-tssource-3d84d1ef0131",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-shuffle-tspositional-s1-c2251dabe93c",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-shuffle-tssource-s1-064f93850255",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-shuffle_blocks-tspositional-s1-f2647780a7fa",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-4b-32f-shuffle_blocks-tssource-s1-1c7f878f2173",
+      "model": "qwen3.5-4b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-chrono-tspositional-9479d75cfd24",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-chrono-tsnone-3d541a7119fd",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-reverse-tspositional-dade39cfdf1b",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-reverse-tssource-3a0be4a22b75",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-reverse_blocks-tspositional-88bbcf5e1ee7",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-reverse_blocks-tssource-b4c923fc655c",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-shuffle-tspositional-s1-3daa832c7111",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-shuffle-tssource-s1-ad239a6ae8d2",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-shuffle_blocks-tspositional-s1-fc15deb4af53",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-4f-shuffle_blocks-tssource-s1-0edf5156928e",
+      "model": "qwen3.5-2b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-chrono-tspositional-f3a00490d4ea",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-chrono-tsnone-5c043cf579c4",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-reverse-tspositional-15b333243b4d",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-reverse-tssource-e839098618a0",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-reverse_blocks-tspositional-1d148b86dbd3",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-reverse_blocks-tssource-956beaf89638",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-shuffle-tspositional-s1-d6b8e17470c1",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-shuffle-tssource-s1-3daad1b6014c",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-shuffle_blocks-tspositional-s1-63a17d7f0b63",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-8f-shuffle_blocks-tssource-s1-982269b0ce92",
+      "model": "qwen3.5-2b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-chrono-tspositional-cc830a7fbbf4",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-chrono-tsnone-e4b9798e7854",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-reverse-tspositional-5cc2ce6fe03e",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-reverse-tssource-870e3690a3d0",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-reverse_blocks-tspositional-a43feb457173",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-reverse_blocks-tssource-71b07dfe4b02",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-shuffle-tspositional-s1-6cf9379d43ae",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-shuffle-tssource-s1-ade7ed0ad983",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-shuffle_blocks-tspositional-s1-a025567badbd",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-16f-shuffle_blocks-tssource-s1-40d5dd488639",
+      "model": "qwen3.5-2b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-chrono-tspositional-bf5507115636",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-chrono-tsnone-f2be592bbdf0",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-reverse-tspositional-039faaf588a0",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-reverse-tssource-775cd36359c6",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-reverse_blocks-tspositional-1c78c7c4b8e1",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-reverse_blocks-tssource-bea36dd4ada9",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-shuffle-tspositional-s1-91d8f3509032",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-shuffle-tssource-s1-0bdc8295182c",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-shuffle_blocks-tspositional-s1-095e3f00a1aa",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-2b-32f-shuffle_blocks-tssource-s1-446d1facb817",
+      "model": "qwen3.5-2b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-chrono-tspositional-c7e66cc5f188",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-chrono-tsnone-c1ef781cc8bd",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-reverse-tspositional-2582c749df66",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-reverse-tssource-3be81cc8bd20",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-reverse_blocks-tspositional-3ed72360c506",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-reverse_blocks-tssource-bdcd20a2a3ee",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-shuffle-tspositional-s1-8a7e29f914ec",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-shuffle-tssource-s1-690648826b34",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-shuffle_blocks-tspositional-s1-af856a5c51e1",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-4f-shuffle_blocks-tssource-s1-7ccf508666df",
+      "model": "qwen3.5-9b",
+      "frame_budget": 4,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-chrono-tspositional-9148996349a2",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-chrono-tsnone-c843bd11eb71",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-reverse-tspositional-5497c5d6a262",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-reverse-tssource-58a0d7052ca9",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-reverse_blocks-tspositional-0c9b9e865d1f",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-reverse_blocks-tssource-16dd017a3aa9",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-shuffle-tspositional-s1-6a6443fea14c",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-shuffle-tssource-s1-d7b3095ff246",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-shuffle_blocks-tspositional-s1-8aff6aedd4ce",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-8f-shuffle_blocks-tssource-s1-5a8b88cb55d5",
+      "model": "qwen3.5-9b",
+      "frame_budget": 8,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-chrono-tspositional-6c6d322f469a",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-chrono-tsnone-c6eeb2740fe1",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-reverse-tspositional-2b7b85f9c202",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-reverse-tssource-30ff1284c1dd",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-reverse_blocks-tspositional-f1b31a762195",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-reverse_blocks-tssource-88c2e07b2c56",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-shuffle-tspositional-s1-4eeddb3b6570",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-shuffle-tssource-s1-692bc925337e",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-shuffle_blocks-tspositional-s1-2910f2ce8472",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-16f-shuffle_blocks-tssource-s1-d037ec4d7265",
+      "model": "qwen3.5-9b",
+      "frame_budget": 16,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-chrono-tspositional-6e7c75c93959",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-chrono-tsnone-28c3be9c42c8",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "none",
+      "timestamp_mode": "none",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-reverse-tspositional-867a6314d3bf",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-reverse-tssource-2fe62ba300e7",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-reverse_blocks-tspositional-1e6e5b0ee187",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "positional",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-reverse_blocks-tssource-ebfd978f5be0",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "reverse_blocks",
+      "timestamp_mode": "source",
+      "seed": 42
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-shuffle-tspositional-s1-79b1a30189a1",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-shuffle-tssource-s1-2b1092514dda",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle",
+      "timestamp_mode": "source",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-shuffle_blocks-tspositional-s1-a35501e0ba96",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "positional",
+      "seed": 1
+    },
+    {
+      "run_id": "q35test-qwen3.5-9b-32f-shuffle_blocks-tssource-s1-6656bc478a2a",
+      "model": "qwen3.5-9b",
+      "frame_budget": 32,
+      "strategy": "uniform",
+      "perturbation": "shuffle_blocks",
+      "timestamp_mode": "source",
+      "seed": 1
+    }
+  ]
+}

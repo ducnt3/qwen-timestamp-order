@@ -1,0 +1,32 @@
+[project]
+name = "research-lab"
+version = "0.2.0"
+description = "Reproducible evaluation of temporal reasoning in video-language models under controlled frame budgets and perturbations."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Apache-2.0" }
+dependencies = ["lab-core"]
+
+[project.optional-dependencies]
+gpu = ["lab-core[gpu]"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+lab-core = { path = "../lab-core", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8", "mypy>=1.13"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["gpu: requires CUDA GPU and model weights (deselected in CI)"]
+addopts = "-m 'not gpu'"

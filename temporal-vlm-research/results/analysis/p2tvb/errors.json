@@ -1,0 +1,124 @@
+{
+  "n_rows": 93000,
+  "n_invalid": 24,
+  "invalid_by_condition": [
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 32,
+      "condition": "chrono-tsnone",
+      "n": 15
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "condition": "chrono-tsnone",
+      "n": 6
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 8,
+      "condition": "shuffle_blocks-tspositional-s1",
+      "n": 1
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "frame_budget": 32,
+      "condition": "chrono-tsnone",
+      "n": 2
+    }
+  ],
+  "top_invalid_responses": {
+    "The question asks for the number of times the person repeated the action in the ": 4,
+    "The person repeats the action of folding the paper multiple times. The sequence ": 2,
+    "Neither A nor B is accurate. The video does not show any interior scenes or livi": 2,
+    "C. From the man to the eye.": 1,
+    "C. From the eye reflection to the man.": 1,
+    "The video begins with a scene in what appears to be a crowded, dimly lit public ": 1,
+    "The video begins with a man in a white suit and hat, who appears to be on a bask": 1,
+    "C. From a close-up to a wide shot.": 1,
+    "Neither A nor B. The scenes transition from a close-up of a person looking out a": 1,
+    "The person repeats the action of placing the red pen on the table and then remov": 1,
+    "The person repeats the action of folding the paper in the first set of actions. ": 1,
+    "The person performs the following distinct actions:\n- Folding the paper in half ": 1,
+    "The person repeats the action of placing the purple egg on the table and then pi": 1,
+    "The person performs a series of actions that can be grouped into distinct sets.\n": 1,
+    "The person repeats the action of picking up the pencil and placing it back down,": 1
+  },
+  "ref_error_rate_by_dim": [
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "action_count",
+      "error_rate": 0.7481
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "action_localization",
+      "error_rate": 0.5969
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "action_sequence",
+      "error_rate": 0.2185
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "moving_direction",
+      "error_rate": 0.8017
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "scene_transition",
+      "error_rate": 0.1973
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "action_count",
+      "error_rate": 0.6828
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "action_localization",
+      "error_rate": 0.5094
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "action_sequence",
+      "error_rate": 0.1808
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "moving_direction",
+      "error_rate": 0.5022
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "scene_transition",
+      "error_rate": 0.1919
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "action_count",
+      "error_rate": 0.667
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "action_localization",
+      "error_rate": 0.4594
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "action_sequence",
+      "error_rate": 0.2014
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "moving_direction",
+      "error_rate": 0.4569
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "scene_transition",
+      "error_rate": 0.173
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.local
+# data: no raw videos or third-party annotations committed (licensing)
+data/cache/
+data/manifests/*.jsonl
+*.mp4
+*.zip
+# run outputs: raw predictions stay local; promoted, verified runs are copied to results/verified/
+results/runs/
+mlruns/
+mlflow.db
+results/analysis/**/long.parquet

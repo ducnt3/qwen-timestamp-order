@@ -1,0 +1,106 @@
+{
+  "n_rows": 118800,
+  "n_invalid": 3,
+  "invalid_by_condition": [
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 4,
+      "condition": "chrono-tsnone",
+      "n": 1
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 8,
+      "condition": "chrono-tsnone",
+      "n": 1
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "frame_budget": 16,
+      "condition": "chrono-tsnone",
+      "n": 1
+    }
+  ],
+  "top_invalid_responses": {
+    "Based on the visual sequence provided:\n\n- The first image shows all five stars i": 1,
+    "Based on the sequence of images provided:\n- In the first image, all stars are ab": 1,
+    "Based on the sequence of events shown in the images:\n- The first four images sho": 1
+  },
+  "ref_error_rate_by_dim": [
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "action",
+      "error_rate": 0.0466
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "attribute_change",
+      "error_rate": 0.3172
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "direction",
+      "error_rate": 0.5471
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "order",
+      "error_rate": 0.2843
+    },
+    {
+      "model": "qwen3-vl-2b-instruct",
+      "dim": "speed",
+      "error_rate": 0.5556
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "action",
+      "error_rate": 0.0347
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "attribute_change",
+      "error_rate": 0.2433
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "direction",
+      "error_rate": 0.5057
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "order",
+      "error_rate": 0.2386
+    },
+    {
+      "model": "qwen3-vl-4b-instruct",
+      "dim": "speed",
+      "error_rate": 0.4972
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "action",
+      "error_rate": 0.0288
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "attribute_change",
+      "error_rate": 0.1828
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "direction",
+      "error_rate": 0.48
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "order",
+      "error_rate": 0.2322
+    },
+    {
+      "model": "qwen3-vl-8b-instruct",
+      "dim": "speed",
+      "error_rate": 0.4444
+    }
+  ]
+}

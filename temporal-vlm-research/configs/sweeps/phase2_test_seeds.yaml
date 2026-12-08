@@ -1,0 +1,15 @@
+# Amendment 2, R1 (exploratory): extra shuffle seeds on the frozen TempCompass test split.
+sweep_name: p2seed
+model_config_paths:
+  - configs/models/qwen3_vl_4b_instruct.yaml
+  - configs/models/qwen3_vl_8b_instruct.yaml
+  - configs/models/qwen3_vl_2b_instruct.yaml
+dataset_config_path: configs/datasets/tempcompass.yaml
+frame_budgets: [8, 16, 32, 4]
+conditions:
+  - {perturbation: shuffle_blocks, timestamp_mode: positional, seed: 2}
+  - {perturbation: shuffle_blocks, timestamp_mode: source, seed: 2}
+  - {perturbation: shuffle_blocks, timestamp_mode: positional, seed: 3}
+  - {perturbation: shuffle_blocks, timestamp_mode: source, seed: 3}
+selection: {split: test, max_samples: null, stratify_by: dim, seed: 42}
+decoding: {temperature: 0.0, max_new_tokens: 32, do_sample: false}

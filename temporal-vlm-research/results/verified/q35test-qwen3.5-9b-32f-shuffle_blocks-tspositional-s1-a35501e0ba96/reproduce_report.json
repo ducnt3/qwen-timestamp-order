@@ -1,0 +1,10 @@
+{
+  "run_a": "q35test-qwen3.5-9b-32f-shuffle_blocks-tspositional-s1-a35501e0ba96",
+  "run_b": "q35test-qwen3.5-9b-32f-shuffle_blocks-tspositional-s1-a35501e0ba96-repro-20261208T025821",
+  "n_common": 990,
+  "response_exact_match_rate": 1.0,
+  "parsed_choice_match_rate": 1.0,
+  "mismatched_question_ids": [],
+  "accuracy_a": 0.6101010101010101,
+  "accuracy_b": 0.6101010101010101
+}
