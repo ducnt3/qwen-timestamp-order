@@ -98,6 +98,7 @@ def amendment2_numbers(lines: list[str], macro: Callable, arm: Callable, root: P
     lines.append(macro("SeedCTwoMin", pp(big.rec.min()), src, "{:+.1f}"))
     lines.append(macro("SeedCTwoMax", pp(big.rec.max()), src, "{:+.1f}"))
     lines.append(macro("SeedCTwoCIPos", f"{int((big.lo > 0).sum())} of {len(big)}", src))
+    lines.append(macro("SeedCTwoLoMin", pp(big.lo.min()), src, "{:+.1f}"))
     for model in QVL:
         g = s[(s.model == model) & (s.budget >= 8)]
         w = WORD[model]
@@ -163,7 +164,7 @@ def seed_table(s: pd.DataFrame) -> str:
         for i, budget in enumerate([8, 16, 32]):
             g = s[(s.model == model) & (s.budget == budget)].sort_values("seed")
             recs = " & ".join(f"${pp(x):+.1f}$" for x in g.rec)
-            share = f"{pp(g.rec.sum() / g.loss.sum()):.0f} [{pp(g.share.min()):.0f}, {pp(g.share.max()):.0f}]"
+            share = f"${pp(g.rec.sum() / g.loss.sum()):.0f}$ [${pp(g.share.min()):.0f}$, ${pp(g.share.max()):.0f}$]"
             body.append(f"{names[model] if i == 0 else ''} & {budget} & {recs} & {share} & ${pp(g.rev.iloc[0]):+.1f}$ \\\\")
     return "\n".join(
         [

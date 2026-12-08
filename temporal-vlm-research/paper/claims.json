@@ -279,6 +279,14 @@
   "value": "590",
   "source": "results/analysis/p2dev/conditions.csv"
  },
+ "GroupsTC": {
+  "value": "132",
+  "source": "results/verified/p2test-*/scores.csv.gz (unique group_id)"
+ },
+ "GroupsTVB": {
+  "value": "1,317",
+  "source": "results/verified/p2tvb-*/scores.csv.gz (unique group_id)"
+ },
  "QNoneInvalidMin": {
   "value": "49",
   "source": "results/analysis/q35test/conditions.csv"
@@ -641,6 +649,10 @@
  },
  "SeedCTwoCIPos": {
   "value": "18 of 18",
+  "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
+ },
+ "SeedCTwoLoMin": {
+  "value": "\\ensuremath{+0.8}",
   "source": "results/verified/{p2test,p2seed}-*/scores.csv.gz (amendment2_robustness.seed_rows)"
  },
  "SeedRecSpanTwoBMax": {

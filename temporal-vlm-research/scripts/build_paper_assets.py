@@ -108,6 +108,9 @@ def condition_numbers(lines: list[str]) -> None:
     if len(dev_n) != 1:
         raise ValueError(f"p2dev: reference cells disagree on question count {dev_n}")
     lines.append(macro("QuestionsDev", int(dev_n[0]), "results/analysis/p2dev/conditions.csv"))
+    for sw, tag in [("p2test", "TC"), ("p2tvb", "TVB")]:  # clusters of the group bootstrap
+        f = sorted((ROOT / "results" / "verified").glob(f"{sw}-*/scores.csv.gz"))[0]
+        lines.append(macro(f"Groups{tag}", f"{pd.read_csv(f).group_id.nunique():,}", f"results/verified/{sw}-*/scores.csv.gz (unique group_id)"))
     c = load("q35test", "conditions.csv")
     src = "results/analysis/q35test/conditions.csv"
     none = c[c.condition == "chrono-tsnone"]
