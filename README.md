@@ -1,5 +1,7 @@
 # When Do Text Timestamps Recover Temporal Order? Code, preregistration and per-question results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24980612.svg)](https://doi.org/10.5281/zenodo.24980612)
+
 Companion repository for the preprint *When Do Text Timestamps Recover Temporal Order? A Preregistered Replication and
 Extension in Qwen Video-Language Models* (Duc Nguyen Tien, Independent Researcher, ORCID 0009-0008-7075-4496, duc@ducnt.dev).
 
