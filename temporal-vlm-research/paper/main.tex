@@ -29,9 +29,9 @@ repeated on TVBench, supports the registered contrasts in \SupTCTotal{} of \Cell
 \CellsTVBTotal{} Qwen3-VL cells. An extension to Qwen3.5, registered after the Qwen3-VL results but before its test runs,
 supports them on TempCompass in \QSupTotal{} cells. Timestamp recovery is measurable but conditional. When whole temporal patches are
 shuffled, keeping each patch's exact timestamp recovers \CTwoTCMin--\CTwoTCMax{} points of agreement on TempCompass for the 4B and 8B
-models. In exploratory analyses on TempCompass that hold across three shuffle seeds, 8B recovers \SeedShareEightBEightMin--\SeedShareEightBEightMax\% of the shuffle loss
+models. In exploratory analyses on TempCompass that hold across three shuffle seeds, 8B recovers \SeedShareEightBEightMin--\SeedShareEightBEightMax\% (range over seeds) of the shuffle loss
 at 8 frames and \SeedShareEightBThirtyTwoMin--\SeedShareEightBThirtyTwoMax\% at 32, but at most \RevRecEightBAllMax{} points on TempCompass and TVBench when patches are reversed;
-4B shows this asymmetry in only \GapPosFourB{} cells. Timestamp use therefore appears to depend on the perturbation, the model size and the number of frames.
+4B shows this asymmetry in only \GapPosFourB{} cells across both benchmarks, none on TempCompass. Timestamp use therefore appears to depend on the perturbation, the model size and the number of frames.
 Both model generations come from one developer, so the results describe Qwen's input design, not video-language models
 in general.
 \end{abstract}
@@ -52,7 +52,7 @@ We contribute:
 \item \textbf{A preregistered, held-out replication.} Four contrasts (C1--C4) were frozen on 2026-11-15, before the test split was
 touched (Qwen3.5 amendment 2026-11-19, post-hoc amendment 2026-12-08; all dated in \texttt{research/preregistration.md} of the public repository). They are tested with a group-clustered bootstrap and Holm correction, then replicated on a second benchmark.
 \item \textbf{An extension in scale, budget and generation.} We add Qwen3-VL-2B, a 4--32 frame sweep of the order effects (8--32 for the timestamp effect), and a
-test on Qwen3.5~\cite{qwen35}, registered before its test runs, which uses the same video processor with a different language backbone.
+test on Qwen3.5~\cite{qwen35}, registered before its test runs (on TempCompass only; its TVBench replication was stopped, \cref{sec:limits}), which uses the same video processor with a different language backbone.
 \item \textbf{Conditional recovery.} An exploratory comparison of timestamp recovery under shuffle and reversal. It
 differs between model scales and, for 8B, holds across three shuffle seeds.
 \end{itemize}
@@ -80,7 +80,7 @@ temporal patches intact and remaps the timestamps exactly.
 \centering\small
 \begin{tabular}{@{}p{0.40\linewidth}p{0.54\linewidth}@{}}
 \toprule
-This paper & Rahman~\cite{rahman2026channeluse}, TempCompass (4B / 8B) \\
+This paper & Rahman~\cite{rahman2026channeluse}, TempCompass (4B / 8B): agreement (.xxx) or difference (points) \\
 \midrule
 C1: reverse, monotonic clock & \texttt{rev}: .455 / .452 \\
 Reverse, travelling clock (frame-level analogue of our C3) & \texttt{rev-mvts}: .492 / .462 \\
@@ -102,13 +102,13 @@ processor: temporal patches of two frames, each preceded by a textual timestamp 
 questions in the 70\% of source-clip groups (\GroupsTC{} groups) assigned by a fixed hash, so the original and conflicting variants of a clip never
 straddle splits. The remaining 30\% of groups (\QuestionsDev{} questions) was used for exploration before preregistration. Replication uses
 all \QuestionsTVB{} questions (\GroupsTVB{} source-clip groups) from five TVBench tasks~\cite{cores2024lostintime}, at a pinned revision: action sequence, scene transition, moving direction,
-action localization, and action count as an order-invariant control.
+action localization, and action count as a nominally order-invariant control. All five tasks enter the TVBench contrasts.
 \textbf{Frames.} We sample $k\in\{4,8,16,32\}$ frames (TVBench: $\{8,32\}$) uniformly at segment centres. Each frame is
 resized to a fixed size of at most $448^2$ pixels, so that resolution does not change with the budget.
 \textbf{Conditions.} Frame order is chronological, \cond{reverse}, \cond{shuffle}, or one of their patch-level
 versions \cond{reverse_blocks} and \cond{shuffle_blocks}, which move whole two-frame patches. Timestamps are either
 \emph{positional} (a monotonic clock by presentation position), \emph{source} (each frame keeps its original time), or
-removed (\emph{none}). The reference is chronological order with positional timestamps.
+removed (\emph{none}). Each sweep runs ten arms per model and budget: chronological with positional or no timestamps, and each of the four orders with positional or source timestamps (shuffles with seed 1). The reference is chronological order with positional timestamps.
 \textbf{Metric.} Greedy decoding with up to 32 new tokens and, on both benchmarks, the TempCompass multi-choice prompt (question, lettered options, ``Please directly give the best option:''). A deterministic rule parser with no model fallback maps
 each answer to an option letter (a leading letter, or an option's text). We report \emph{agreement with the original-video label}. Under perturbation, this measures
 whether the model recovered the original chronology. It is not the accuracy on the perturbed clip, whose correct
@@ -164,10 +164,10 @@ from this assistant. Roles are detailed at the end of the paper.
 
 \section{Results}
 \textbf{Execution.} The Qwen3-VL sweeps produced \AnswersTC{} answers on TempCompass (\InvalidTC{} invalid) and \AnswersTVB{} on
-TVBench (\InvalidTVB{} invalid), with no errors. The Qwen3.5 sweep produced \AnswersQTC{} answers on TempCompass (\InvalidQTC{} invalid, mostly in the arm without timestamps and at most \QOtherInvalidMax\% in any other run; reference agreement \RefQTCMin--\RefQTCMax). The host hard-reset during the runs. Interrupted runs were resumed from their
+TVBench (\InvalidTVB{} invalid), with no errors. The Qwen3.5 sweep produced \AnswersQTC{} answers on TempCompass (\InvalidQTC{} invalid, mostly in the arm without timestamps and at most \QOtherInvalidMax\% in any other run; reference agreement \RefQTCMin--\RefQTCMax). The host machine hard-reset several times during the runs. Interrupted runs were resumed from their
 saved predictions and never re-drawn. \ReproCells{} Qwen3-VL runs (model $\times$ budget $\times$ condition), re-executed from their frozen configurations, reproduced all
 \ReproResponses{} responses byte for byte, as did \QReproCells{} Qwen3.5 runs (\QReproResponses{} responses) re-executed in the
-post-hoc amendment (\cref{sec:robust}). Reference agreement is \RefTCMin--\RefTCMax{} on TempCompass and \RefTVBMin--\RefTVBMax{} on TVBench.
+post-hoc amendment (\cref{sec:robust}). Qwen3-VL reference agreement is \RefTCMin--\RefTCMax{} on TempCompass and \RefTVBMin--\RefTVBMax{} on TVBench.
 
 \textbf{Order sensitivity and incomplete restoration (C1, C3, C4).} Every C1, C3 and C4 cell is supported on both benchmarks
 (\cref{tab:confirmatory}, \cref{fig:effects}), so the registered criterion for ``pixel order dominates timestamp text'' is met: presentation order dominates timestamp text. Reversing the
@@ -214,10 +214,10 @@ exploratory. CIs are uncorrected.
 The recovered share is the recovery under shuffle (source minus positional timestamps) divided by the shuffle loss (reference minus shuffle with positional timestamps), as a ratio of sums over questions with a group-bootstrap percentile CI; pooled over seeds it is summed recovery over summed loss. For 8B on TempCompass, the recovered share of the shuffle loss is \ShareEightBEight\% [\ShareEightBEightLo, \ShareEightBEightHi] at 8 frames,
 \ShareEightBSixteen\% [\ShareEightBSixteenLo, \ShareEightBSixteenHi] at 16 and \ShareEightBThirtyTwo\%
 [\ShareEightBThirtyTwoLo, \ShareEightBThirtyTwoHi] at 32. Under reversal the same model recovers only \RevRecEightBMin{} to
-\RevRecEightBMax{} points, and the difference excludes 0 in \GapPosEightB{} cells over both benchmarks. 4B does not show
+\RevRecEightBMax{} points on TempCompass, and the difference excludes 0 in \GapPosEightB{} cells over both benchmarks. 4B does not show
 this pattern consistently: on TempCompass it recovers \RevRecFourBMin{} to \RevRecFourBMax{} points under reversal and
-\ShufRecFourBMin{} to \ShufRecFourBMax{} under shuffle, and the difference favours shuffle in \GapPosFourB{} cells and
-reversal in \GapNegFourB. 2B recovers at most \ShufRecTwoBMax{} points under shuffle on TempCompass, and \RevRecTwoBMin{} to \RevRecTwoBMax{} under
+\ShufRecFourBMin{} to \ShufRecFourBMax{} under shuffle, and the difference favours shuffle in none of these cells and reversal in
+one. Over both benchmarks it favours shuffle in \GapPosFourB{} cells, a TVBench cell, and reversal in \GapNegFourB. 2B recovers at most \ShufRecTwoBMax{} points under shuffle on TempCompass, and \RevRecTwoBMin{} to \RevRecTwoBMax{} under
 reversal. In Qwen3.5 the difference favours shuffle in \QGapPos{} cells, and the recovered share is
 \QShareMin--\QShareMax\%. We did not test a mechanism. One reading is that text helps most when the presented sequence is
 incoherent, while a reversed sequence is itself a plausible video. The 4B result is evidence against a general rule.
@@ -269,7 +269,7 @@ and recovery under \cond{reverse_blocks}, which has no seed. Per-pair 95\% CIs: 
 \label{tab:seeds}
 \end{table}
 
-\section{Limitations}
+\section{Limitations}\label{sec:limits}
 \begin{itemize}\setlength\itemsep{0pt}
 \item \textbf{Single model lineage and prompt.} Both families come from one developer and share a video processor, so the six models are not
 independent architectures and our conclusions concern Qwen's input design. Other ways of encoding time, such as
@@ -281,6 +281,7 @@ chronology. It is not the correctness of the answer for the perturbed clip.
 more shuffle seeds were added only after the results were known.
 \item \textbf{Exploratory core.} The shuffle--reversal comparison was formulated after the results were known and needs an
 independent test.
+\item \textbf{Registration timestamps.} The preregistration and its amendments were time-stamped by commits in a private git repository. The public snapshot carries the dated file but not that history, so readers cannot verify the dates independently.
 \item \textbf{Qwen3.5 caveats.}
   \begin{itemize}\setlength\itemsep{0pt}
   \item With timestamps removed, Qwen3.5 answers in prose, leaving \QNoneInvalidMin--\QNoneInvalidMax\% of answers
@@ -303,7 +304,7 @@ conflict from a reversed clip whose clock was renumbered.
 
 \textbf{Data and code availability.} The preregistration (with its amendments and deviation log), configurations with pinned model
 and dataset revisions, analysis code, per-question scores of all reported runs, and the script that generates every
-number in this paper are public at \url{https://github.com/ducnt3/qwen-timestamp-order} and archived on Zenodo (release v1.0.1 matches this version; all versions: \href{https://doi.org/10.5281/zenodo.24980611}{doi:10.5281/zenodo.24980611}). Videos, question text and answer
+number in this paper are public at \url{https://github.com/ducnt3/qwen-timestamp-order} and archived on Zenodo (release v1.0.1 reproduces every number in this version; all versions: \href{https://doi.org/10.5281/zenodo.24980611}{doi:10.5281/zenodo.24980611}). Videos, question text and answer
 keys are not redistributed.
 
 \textbf{Declarations.} Funding: none; the work was self-funded. Competing interests: the author declares none. Ethics: the study

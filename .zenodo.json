@@ -1,9 +1,9 @@
 {
   "title": "When Do Text Timestamps Recover Temporal Order? Code, preregistration and per-question results",
   "upload_type": "software",
-  "description": "Companion release for the preprint 'When Do Text Timestamps Recover Temporal Order? A Preregistered Replication and Extension in Qwen Video-Language Models'. Contains the preregistration and amendments, frozen configurations, the experiment harness, per-question scores of all 372 reported runs (no answer keys, question text, videos or model responses), and the scripts that regenerate every number in the paper. Code is MIT-licensed; results, preregistration and paper text are CC BY-NC 4.0 because they derive from TempCompass (CC BY-NC 4.0).",
+  "description": "Companion release for the preprint 'When Do Text Timestamps Recover Temporal Order? A Preregistered Replication and Extension in Qwen Video-Language Models'. Contains the preregistration and amendments, frozen configurations, the experiment harness, per-question scores of all 372 reported runs (no answer keys, question text, videos or model responses), and the scripts that regenerate every number in the paper. Code is MIT-licensed; the paper text and figures are CC BY 4.0; results and preregistration are CC BY-NC 4.0 because the per-question results derive from TempCompass (CC BY-NC 4.0).",
   "creators": [{"name": "Nguyen Tien, Duc", "affiliation": "Independent Researcher", "orcid": "0009-0008-7075-4496"}],
   "license": "cc-by-nc-4.0",
   "keywords": ["video-language models", "temporal reasoning", "timestamps", "preregistration", "Qwen3-VL", "Qwen3.5", "replication"],
-  "version": "1.0.1"
+  "version": "1.0.2"
 }

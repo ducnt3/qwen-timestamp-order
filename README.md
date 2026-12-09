@@ -32,7 +32,8 @@ benchmark videos, which you must obtain yourself from TempCompass and TVBench un
 
 ## Licences
 - Code (`lab-core/`, `temporal-vlm-research/src`, `scripts`, `tests`): MIT, see `LICENSE`.
-- Results, preregistration and paper text: CC BY-NC 4.0, because the per-question results derive from TempCompass
+- Paper text and figures (`temporal-vlm-research/paper/`): CC BY 4.0, the licence of the Research Square preprint.
+- Results and preregistration: CC BY-NC 4.0, because the per-question results derive from TempCompass
   (CC BY-NC 4.0). TVBench is CC BY 4.0. No video, frame, question text or answer key is redistributed.
 
 ## Use of AI tools
