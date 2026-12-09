@@ -7,10 +7,24 @@ authors:
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0008-7075-4496"
     email: "duc@ducnt.dev"
-version: "1.0.2"
+version: "1.0.3"
 date-released: "2026-12-09"
 repository-code: "https://github.com/ducnt3/qwen-timestamp-order"
 license:
   - MIT
   - CC-BY-4.0
   - CC-BY-NC-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24980611"
+    description: "Concept DOI of the Zenodo archive (all versions)"
+preferred-citation:
+  type: article
+  title: "When Do Text Timestamps Recover Temporal Order? A Preregistered Replication and Extension in Qwen Video-Language Models"
+  authors:
+    - family-names: "Nguyen Tien"
+      given-names: "Duc"
+      orcid: "https://orcid.org/0009-0008-7075-4496"
+  journal: "Research Square (preprint)"
+  doi: "10.21203/rs.3.rs-12033485/v1"
+  year: 2026

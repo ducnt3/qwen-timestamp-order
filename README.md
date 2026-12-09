@@ -4,6 +4,7 @@
 
 Companion repository for the preprint *When Do Text Timestamps Recover Temporal Order? A Preregistered Replication and
 Extension in Qwen Video-Language Models* (Duc Nguyen Tien, Independent Researcher, ORCID 0009-0008-7075-4496, duc@ducnt.dev).
+Preprint: Research Square, [doi:10.21203/rs.3.rs-12033485](https://doi.org/10.21203/rs.3.rs-12033485/v1).
 
 ## Contents
 - `temporal-vlm-research/research/preregistration.md`: the preregistration, its two amendments and the deviation log, as
